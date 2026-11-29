@@ -14,7 +14,7 @@ to explain, check and template device configuration parameters.
 A QuickApp downloads `index.json` and then only the manufacturer files it needs, e.g.
 `https://raw.githubusercontent.com/GIGS1975/SHS_ZWAVE_DICTIONARY/main/manufacturers/0x010f.json`.
 
-## Format (format 1)
+## Format (format 2)
 
 ```
 { "mfr": "0x010f", "name": "Fibargroup",
@@ -26,7 +26,11 @@ A QuickApp downloads `index.json` and then only the manufacturer files it needs,
 
 Parameter keys: `n` number, `m` bit mask (partial parameter), `l` label, `ds` description,
 `s` size in bytes, `min`/`max`, `d` default, `u` unit, `us` unsigned, `ro` read-only,
-`wo` write-only, `pu` purpose tag, `nm` no manual entry (options only), `o` options `[value, label]`.
+`wo` write-only, `pu` purpose tag, `nm` no manual entry (options only), `o` options `[value, label]`,
+`fv` firmware range `[from, to)` in which the parameter exists (`from` inclusive, `to` exclusive,
+`null` = open). A parameter without `fv` exists on every firmware the model covers. The same
+parameter number can appear more than once with different `fv` ranges when its definition changes
+between firmware versions.
 
 Device matching: manufacturer id (file) + product type `t` + product id `i`
 (from the HC3 `productInfo`), optionally limited to a firmware range `fw`.

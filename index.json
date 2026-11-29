@@ -1,7 +1,7 @@
 {
  "source": "Z-Wave JS device database (@zwave-js/config 15.32.4, MIT licence)",
  "built": "2026-11-29",
- "format": 1,
+ "format": 2,
  "manufacturers": {
   "0x0000": {
    "name": "Silicon Labs",
@@ -43,7 +43,7 @@
    "name": "HomeSeer Technologies",
    "file": "manufacturers/0x000c.json",
    "models": 20,
-   "bytes": 23284
+   "bytes": 24406
   },
   "0x0010": {
    "name": "Residential Control Systems, Inc. (RCS)",
@@ -193,7 +193,7 @@
    "name": "GE",
    "file": "manufacturers/0x0063.json",
    "models": 142,
-   "bytes": 88091
+   "bytes": 88937
   },
   "0x0064": {
    "name": "Reitz-Group.de",
@@ -277,7 +277,7 @@
    "name": "AEON Labs",
    "file": "manufacturers/0x0086.json",
    "models": 59,
-   "bytes": 174880
+   "bytes": 202771
   },
   "0x0089": {
    "name": "Team Precision PCL",
@@ -337,7 +337,7 @@
    "name": "NorthQ",
    "file": "manufacturers/0x0096.json",
    "models": 4,
-   "bytes": 5114
+   "bytes": 6231
   },
   "0x0097": {
    "name": "Wintop",
@@ -433,13 +433,13 @@
    "name": "Poly-control",
    "file": "manufacturers/0x010e.json",
    "models": 4,
-   "bytes": 4234
+   "bytes": 4253
   },
   "0x010f": {
    "name": "Fibargroup",
    "file": "manufacturers/0x010f.json",
    "models": 51,
-   "bytes": 263243
+   "bytes": 269075
   },
   "0x0110": {
    "name": "Frostdale",
@@ -625,7 +625,7 @@
    "name": "Safe Grow",
    "file": "manufacturers/0x013c.json",
    "models": 46,
-   "bytes": 54189
+   "bytes": 54749
   },
   "0x0140": {
    "name": "Computime",
@@ -709,7 +709,7 @@
    "name": "Popp & Co",
    "file": "manufacturers/0x0154.json",
    "models": 25,
-   "bytes": 22912
+   "bytes": 23003
   },
   "0x0156": {
    "name": "Vivint",
@@ -727,7 +727,7 @@
    "name": "Qubino",
    "file": "manufacturers/0x0159.json",
    "models": 30,
-   "bytes": 74243
+   "bytes": 74406
   },
   "0x015a": {
    "name": "Jin Tao Bao",
@@ -757,7 +757,7 @@
    "name": "McoHome Technology Co., Ltd.",
    "file": "manufacturers/0x015f.json",
    "models": 44,
-   "bytes": 97390
+   "bytes": 98937
   },
   "0x0160": {
    "name": "Essence Security",
@@ -805,7 +805,7 @@
    "name": "Fantem",
    "file": "manufacturers/0x016a.json",
    "models": 15,
-   "bytes": 41637
+   "bytes": 48649
   },
   "0x0242": {
    "name": "KDDI CORPORATION",
@@ -991,13 +991,13 @@
    "name": "Sensative AB",
    "file": "manufacturers/0x019a.json",
    "models": 5,
-   "bytes": 7641
+   "bytes": 9023
   },
   "0x019b": {
    "name": "Heatit",
    "file": "manufacturers/0x019b.json",
    "models": 27,
-   "bytes": 43366
+   "bytes": 45068
   },
   "0x019c": {
    "name": "Amdocs",
@@ -1171,7 +1171,7 @@
    "name": "Logic Group",
    "file": "manufacturers/0x0234.json",
    "models": 13,
-   "bytes": 71295
+   "bytes": 79342
   },
   "0x0236": {
    "name": "Bandi Comm Tech Inc.",
@@ -1435,7 +1435,7 @@
    "name": "Zooz",
    "file": "manufacturers/0x027a.json",
    "models": 64,
-   "bytes": 134700
+   "bytes": 234321
   },
   "0x027b": {
    "name": "White Rabbit",
@@ -1477,7 +1477,7 @@
    "name": "HAB Home Intelligence, LLC",
    "file": "manufacturers/0x0287.json",
    "models": 2,
-   "bytes": 1582
+   "bytes": 2148
   },
   "0x028a": {
    "name": "Askey Computer Corp.",
@@ -1585,7 +1585,7 @@
    "name": "NIE Technology Co., Ltd.",
    "file": "manufacturers/0x0312.json",
    "models": 47,
-   "bytes": 49236
+   "bytes": 49377
   },
   "0x0313": {
    "name": "Hoppe",
@@ -1621,7 +1621,7 @@
    "name": "Inovelli",
    "file": "manufacturers/0x031e.json",
    "models": 13,
-   "bytes": 79776
+   "bytes": 89170
   },
   "0x0320": {
    "name": "China Security & Fire IOT Sensing CO., Ltd.",
@@ -1699,7 +1699,7 @@
    "name": "HELTUN",
    "file": "manufacturers/0x0344.json",
    "models": 10,
-   "bytes": 62427
+   "bytes": 72728
   },
   "0x0345": {
    "name": "Swidget Corp",
@@ -1711,7 +1711,7 @@
    "name": "Ring",
    "file": "manufacturers/0x0346.json",
    "models": 16,
-   "bytes": 15870
+   "bytes": 16904
   },
   "0x0348": {
    "name": "KUNDO xT GmbH",
@@ -1819,13 +1819,13 @@
    "name": "Aeotec Ltd.",
    "file": "manufacturers/0x0371.json",
    "models": 39,
-   "bytes": 205004
+   "bytes": 206535
   },
   "0x0373": {
    "name": "ID Lock AS",
    "file": "manufacturers/0x0373.json",
    "models": 1,
-   "bytes": 1366
+   "bytes": 2271
   },
   "0x0374": {
    "name": "Hyundai Telecom",
@@ -2161,7 +2161,7 @@
    "name": "Shelly Europe Ltd.",
    "file": "manufacturers/0x0460.json",
    "models": 24,
-   "bytes": 57950
+   "bytes": 58894
   },
   "0x0463": {
    "name": "Fortune Brands",
