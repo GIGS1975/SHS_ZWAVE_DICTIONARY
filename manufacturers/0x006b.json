@@ -1,0 +1,1 @@
+{"mfr":"0x006b","name":"Tricklestar Ltd. (former Empower Controls Ltd.)","devices":[{"label":"200ZW-US-W","desc":"2-Button Z-Wave Remote Control","match":[{"t":"0x0010","i":"0x0003"}],"params":[]},{"label":"20300ZW","desc":"EU Z-Wave Interface Device + Mac Widget HAI","match":[{"t":"0x0028","i":"0x0000"}],"params":[]}]}

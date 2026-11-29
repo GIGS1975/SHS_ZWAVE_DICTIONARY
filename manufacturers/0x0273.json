@@ -1,0 +1,1 @@
+{"mfr":"0x0273","name":"LG Innotek","devices":[{"label":"OSLI-01","desc":"Open Sensor","match":[{"t":"0x0003","i":"0x0001"}],"params":[{"n":1,"l":"Battery Report Period","s":1,"min":1,"max":255,"d":24,"u":"minutes","ds":"The period is set in 15 minute increments (multiply the value by 15)","us":1,"pu":"reporting_interval.battery"}]}]}

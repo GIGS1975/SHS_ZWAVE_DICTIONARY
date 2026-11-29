@@ -1,0 +1,1 @@
+{"mfr":"0x0112","name":"MITSUMI","devices":[{"label":"ITB-5088","desc":"","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"ITB-5104","desc":"Gateway Controller","match":[{"t":"0x0010","i":"0x0001"}],"params":[]}]}

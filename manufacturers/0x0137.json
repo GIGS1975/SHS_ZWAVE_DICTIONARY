@@ -1,0 +1,1 @@
+{"mfr":"0x0137","name":"FollowGood Technology Company Ltd.","devices":[{"label":"ELK-1001","desc":"FollowGood - Fingerprint Door Lock","match":[{"t":"0x1001","i":"0x0001"}],"params":[]},{"label":"PU-1000","desc":"Gateway","match":[{"t":"0x2001","i":"0x0001"}],"params":[]},{"label":"SWZ-1002","desc":"Power Switch","match":[{"t":"0x3001","i":"0x0002"}],"params":[]}]}

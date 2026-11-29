@@ -1,0 +1,1 @@
+{"mfr":"0x0224","name":"LifeShield, LLC","devices":[{"label":"S30","desc":"LifeShield Base","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"S40LR0-01","desc":"Smart Home Hub","match":[{"t":"0x0001","i":"0x0002"}],"params":[]}]}

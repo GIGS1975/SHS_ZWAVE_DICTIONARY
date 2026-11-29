@@ -1,0 +1,1 @@
+{"mfr":"0x013b","name":"AstraLink","devices":[{"label":"HXS1000","desc":"Astralink Android Home Station","match":[{"t":"0x1000","i":"0x1828"}],"params":[]}]}

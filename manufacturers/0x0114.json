@@ -1,0 +1,1 @@
+{"mfr":"0x0114","name":"Kichler","devices":[{"label":"12387","desc":"Design Pro LED Z Wave Dimmer Module","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"15DC200","desc":"200W Design Pro LED Controller","match":[{"t":"0xb005","i":"0x3b60"}],"params":[]},{"label":"LVPS Switch","desc":"Kichler - LVPS Switch","match":[{"t":"0xb005","i":"0x3bc4"}],"params":[]}]}

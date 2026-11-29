@@ -1,0 +1,1 @@
+{"mfr":"0x0320","name":"China Security & Fire IOT Sensing CO., Ltd.","devices":[{"label":"HO-09ZW","desc":"Magnetic Contact","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"LH-990ZW","desc":"Wireless Passive Infrared Detector","match":[{"t":"0x0002","i":"0x0001"}],"params":[]}]}

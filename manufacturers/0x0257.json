@@ -1,0 +1,1 @@
+{"mfr":"0x0257","name":"PARATECH","devices":[{"label":"FCP-01","desc":"FESCO H2","match":[{"t":"0x004d","i":"0x0001"}],"params":[]}]}

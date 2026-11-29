@@ -1,0 +1,1 @@
+{"mfr":"0x0020","name":"Universal Electronics Inc.","devices":[{"label":"45601","desc":"Advanced Remote Wireless Lighting Control","match":[{"t":"0x8007","i":"0x1391"}],"params":[]},{"label":"8700BJ0-R","desc":"Monster Revolution 200 Remote","match":[{"t":"0x8007","i":"0x1398"}],"params":[]}]}

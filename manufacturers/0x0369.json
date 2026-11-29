@@ -1,0 +1,1 @@
+{"mfr":"0x0369","name":"2KLIC","devices":[{"label":"7440-MC-FS","desc":"Connectair Module","match":[{"t":"0x0100","i":"0x0101"}],"params":[]},{"label":"CW7","desc":"Controller","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

@@ -1,0 +1,1 @@
+{"mfr":"0x0230","name":"Alphonsus Tech","devices":[{"label":"IDL-101","desc":"Z-Wave Lock","match":[{"t":"0x0003","i":"0x0001"}],"params":[{"n":1,"l":"Door Lock Mode","s":1,"min":0,"max":3,"d":1,"ds":"Sets the door lock mode","nm":1,"o":[[0,"Disable away manual lock"],[1,"Disable away auto lock"],[2,"Enable away manual lock"],[3,"Enable away auto lock"]]}]}]}

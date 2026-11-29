@@ -1,0 +1,1 @@
+{"mfr":"0x022d","name":"Mercury Corporation","devices":[{"label":"MC01-1702OPS","desc":"Door Sensor","match":[{"t":"0x0401","i":"0x0101"}],"params":[]},{"label":"MC01-507L","desc":"IoT Hub","match":[{"t":"0x0100","i":"0x0001"}],"params":[]},{"label":"MC03-611ZM","desc":"IoT Home Manager Hub(LTE Type)","match":[{"t":"0x0100","i":"0x0301"}],"params":[]}]}

@@ -1,0 +1,1 @@
+{"mfr":"0x0223","name":"DTV Research Unipessoal, Lda","devices":[{"label":"G513V1","desc":"TELE System GetMagic","match":[{"t":"0x0001","i":"0x0002"}],"params":[]},{"label":"HA101","desc":"Schwaiger Home Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

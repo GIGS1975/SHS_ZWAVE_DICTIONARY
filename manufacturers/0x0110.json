@@ -1,0 +1,1 @@
+{"mfr":"0x0110","name":"Frostdale","devices":[{"label":"FDN2300","desc":"3way Switch with Temp Sensor","match":[{"t":"0x7333","i":"0x0031"}],"params":[]},{"label":"FDN2311","desc":"nanogrid™ Wireless Light Switch","match":[{"t":"0x2411","i":"0x0001"}],"params":[]}]}

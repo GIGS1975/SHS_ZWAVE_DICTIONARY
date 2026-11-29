@@ -1,0 +1,1 @@
+{"mfr":"0x023c","name":"SafeTech Products","devices":[{"label":"QBBIOZW","desc":"Quickbox - Home Edition","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"QLDLZW","desc":"Doorlock","match":[{"t":"0x0001","i":"0x0002"}],"params":[]}]}

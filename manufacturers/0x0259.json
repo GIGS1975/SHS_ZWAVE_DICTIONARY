@@ -1,0 +1,1 @@
+{"mfr":"0x0259","name":"Starkoff","devices":[{"label":"PG200","desc":"PowerGate","match":[{"t":"0x0003","i":"0x0022"}],"params":[]},{"label":"RPB11647BS","desc":"P-M-O","match":[{"t":"0x0003","i":"0x0002"}],"params":[]}]}

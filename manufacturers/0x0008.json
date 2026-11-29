@@ -1,0 +1,1 @@
+{"mfr":"0x0008","name":"Wayne Dalton","devices":[{"label":"WDTC-20","desc":"Thermostat","match":[{"t":"0x0007","i":"0x0020"}],"params":[]},{"label":"XL524","desc":"RCS Thermostat","match":[{"t":"0x5452","i":"0x5442"}],"params":[]}]}

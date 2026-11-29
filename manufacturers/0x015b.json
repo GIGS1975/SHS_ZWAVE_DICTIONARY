@@ -1,0 +1,1 @@
+{"mfr":"0x015b","name":"LG Electronics","devices":[{"label":"IGC73W","desc":"SmartThinQ(Standard) Hub 2.0","match":[{"t":"0x0bb9","i":"0x0bb9"}],"params":[]},{"label":"IHU50","desc":"Home IoT Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"LAP255U","desc":"Woofer IoT","match":[{"t":"0x0002","i":"0x0001"}],"params":[]}]}

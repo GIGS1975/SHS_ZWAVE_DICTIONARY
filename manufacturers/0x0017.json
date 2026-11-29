@@ -1,0 +1,1 @@
+{"mfr":"0x0017","name":"HiTech Automation","devices":[{"label":"9600050000","desc":"EbV HeatApp Sensor","match":[{"t":"0x0001","i":"0x0002"}],"params":[]},{"label":"9600801000","desc":"EbV Floor Heating Regulator","match":[{"t":"0x0006","i":"0x0003"}],"params":[]},{"label":"GDC1","desc":"Telguard","match":[{"t":"0x0001","i":"0x0111"}],"params":[]}]}

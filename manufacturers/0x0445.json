@@ -1,0 +1,1 @@
+{"mfr":"0x0445","name":"URC Automation","devices":[{"label":"TRF-ZW10","desc":"Z-Wave Gateway","match":[{"t":"0x0020","i":"0x0001"}],"params":[]}]}

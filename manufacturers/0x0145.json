@@ -1,0 +1,1 @@
+{"mfr":"0x0145","name":"Buffalo Inc.","devices":[{"label":"HW-100V15A-ZW","desc":"Buffalo","match":[{"t":"0x0001","i":"0x0004"}],"params":[]},{"label":"TM-H2VHA081","desc":"Buffalo Switch","match":[{"t":"0x0002","i":"0x0002"}],"params":[]}]}

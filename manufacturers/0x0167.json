@@ -1,0 +1,1 @@
+{"mfr":"0x0167","name":"SecureNet Technologies","devices":[{"label":"WS900-29","desc":"Wireless Alarm System with Integrated Home Automation","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"WS901","desc":"Wireless Alarm System with Integrated Home Automation","match":[{"t":"0x0002","i":"0x0001"},{"t":"0x0003","i":"0x0001"}],"params":[]}]}

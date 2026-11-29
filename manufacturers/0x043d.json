@@ -1,0 +1,1 @@
+{"mfr":"0x043d","name":"Lockly","devices":[{"label":"PGD728F ZPU","desc":"Smart Lock - Secure Plus","match":[{"t":"0x0003","i":"0x0001"}],"params":[{"n":1,"l":"Fingerprint Module","s":1,"min":0,"max":1,"d":0,"us":1,"nm":1,"o":[[0,"Enable"],[1,"Disable"]]}]}]}

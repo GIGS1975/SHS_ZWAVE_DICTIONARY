@@ -1,0 +1,1 @@
+{"mfr":"0x0127","name":"DMP (Digital Monitoring Products)","devices":[{"label":"738ZPL","desc":"738Zplus","match":[{"t":"0x0738","i":"0x0001"}],"params":[]},{"label":"XTLPL","desc":"XTLplus","match":[{"t":"0x0738","i":"0x0002"}],"params":[]}]}

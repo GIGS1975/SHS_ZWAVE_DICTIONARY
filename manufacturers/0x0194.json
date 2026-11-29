@@ -1,0 +1,1 @@
+{"mfr":"0x0194","name":"Clare Controls","devices":[{"label":"CLIQ-MOSM-10","desc":"CLIQ.mini Controller","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"CLR-C1-PNLX","desc":"ClareOne Panel","match":[{"t":"0x0002","i":"0x0002"}],"params":[]}]}

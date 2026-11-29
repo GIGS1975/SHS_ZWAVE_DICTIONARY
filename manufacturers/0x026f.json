@@ -1,0 +1,1 @@
+{"mfr":"0x026f","name":"FireAngel","devices":[{"label":"ZHT-630","desc":"Thermistek Heat Alarm/Detector","match":[{"t":"0x0001","i":"0x0002"},{"t":"0x0002","i":"0x0002"}],"params":[]},{"label":"ZST-630","desc":"Thermoptek Smoke Alarm/Smoke Detector","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

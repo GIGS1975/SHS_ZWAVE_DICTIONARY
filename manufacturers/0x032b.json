@@ -1,0 +1,1 @@
+{"mfr":"0x032b","name":"Anchor Tech","devices":[{"label":"ZD2102-5","desc":"Door Sensor","match":[{"t":"0x2001","i":"0x0106"}],"params":[{"n":1,"l":"Configuration - External Switch","s":1,"min":0,"max":255,"d":0,"us":1,"nm":1,"o":[[0,"Disable"],[255,"Enable"]]}]}]}

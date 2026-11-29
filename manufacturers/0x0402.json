@@ -1,0 +1,1 @@
+{"mfr":"0x0402","name":"Sony Mobile Communications Inc.","devices":[{"label":"NCP-HG100","desc":"AI Home Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"NSD-G1000T","desc":"ONU Integrated Service Router","match":[{"t":"0x0002","i":"0x0001"}],"params":[]}]}

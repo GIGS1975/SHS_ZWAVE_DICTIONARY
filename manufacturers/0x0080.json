@@ -1,0 +1,1 @@
+{"mfr":"0x0080","name":"DucoTronic","devices":[{"label":"CO2 sensor","desc":"CO2 Sensor","match":[{"t":"0x0004","i":"0x0001"}],"params":[]},{"label":"Grating Unit","desc":"MaxTronic - Grating Unit","match":[{"t":"0x0001","i":"0x0003"}],"params":[]}]}

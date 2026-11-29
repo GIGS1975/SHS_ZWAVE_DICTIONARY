@@ -1,0 +1,1 @@
+{"mfr":"0x0286","name":"Shenzhen Easyhome Technology Co., Ltd.","devices":[{"label":"EH-DS-01","desc":"Door/Window Sensor","match":[{"t":"0x0186","i":"0x0186"}],"params":[]},{"label":"ZWDS01","desc":"DoorSensor","match":[{"t":"0x0187","i":"0x0197"},{"t":"0x0188","i":"0x0198"}],"params":[]}]}

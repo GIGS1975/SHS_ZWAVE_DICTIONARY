@@ -1,0 +1,1 @@
+{"mfr":"0x009e","name":"Adventure Interactive","devices":[{"label":"0201002 V1.13","desc":"AI Ring US (QEES)","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"AI SWITCH","desc":"AI Switch US (QEES)","match":[{"t":"0x0002","i":"0x0001"}],"params":[]}]}

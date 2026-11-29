@@ -1,0 +1,1 @@
+{"mfr":"0x0122","name":"MSK - Miyakawa Seisakusho","devices":[{"label":"ED2.0 METER ADAPTER","desc":"Prodrive - ED2.0 Meter Adapter","match":[{"t":"0x0000","i":"0x0000"}],"params":[]},{"label":"ME-D101","desc":"MSK CT Type Electric Power Measuring Instrument","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

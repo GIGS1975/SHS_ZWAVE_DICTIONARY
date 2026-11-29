@@ -1,0 +1,1 @@
+{"mfr":"0x0240","name":"Technicolor","devices":[{"label":"HOVISBOXSH","desc":"IZE Extender","match":[{"t":"0x0001","i":"0x0001"}],"params":[]},{"label":"MBHA10","desc":"SmartHub","match":[{"t":"0x0002","i":"0x0001"}],"params":[]}]}

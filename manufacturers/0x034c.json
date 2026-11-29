@@ -1,0 +1,1 @@
+{"mfr":"0x034c","name":"KOCOM","devices":[{"label":"KAS-Z10","desc":"PIR Sensor","match":[{"t":"0x0003","i":"0x0001"}],"params":[]},{"label":"KMS-Z10","desc":"Door / Window Sensor","match":[{"t":"0x0003","i":"0x0002"}],"params":[]}]}

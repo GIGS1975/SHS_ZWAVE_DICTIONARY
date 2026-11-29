@@ -1,0 +1,1 @@
+{"mfr":"0x0125","name":"Motion Control Systems","devices":[{"label":"ZWUS-5","desc":"Z-Wave Native Tubular Motor","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

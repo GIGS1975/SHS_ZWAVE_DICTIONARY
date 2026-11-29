@@ -1,0 +1,1 @@
+{"mfr":"0x0091","name":"Kamstrup A/S","devices":[{"label":"electricity_meter","desc":"Electricity Meters","match":[{"t":"0x0001","i":"0x0091"}],"params":[]}]}

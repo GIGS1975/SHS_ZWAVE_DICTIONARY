@@ -1,0 +1,1 @@
+{"mfr":"0x027e","name":"Nokia","devices":[{"label":"G-240WZ","desc":"Nokia Smart Home GPON ONT","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0002","i":"0x0001"}],"params":[]}]}

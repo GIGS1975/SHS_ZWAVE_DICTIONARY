@@ -1,0 +1,1 @@
+{"mfr":"0x0003","name":"Schlage","devices":[{"label":"BE468","desc":"Schlage Lock","match":[{"t":"0x6349","i":"0x5044"}],"params":[]},{"label":"BE469","desc":"Schlage Lock","match":[{"t":"0x6341","i":"0x0544"},{"t":"0x6341","i":"0x5044"}],"params":[]}]}
