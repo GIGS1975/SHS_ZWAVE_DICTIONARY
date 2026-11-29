@@ -1,0 +1,1 @@
+{"mfr":"0x0452","brand":"Ultraloq","models":[{"model":"U-BOLT-PRO-ZWAVE","file":"firmwares/ultraloq/U-BOLT-PRO-ZWAVE.json","match":[{"t":"0x0004","i":"0x0001"}],"up":[{"v":"1.5","log":"Fixed door state issue","files":[{"url":"https://file.u-tec.com/homekit/U-BOLT-PRO-ZWAVE_V1.5.gbl","sha":"fc0b831cf69dfbf4af7b6c95ee92b349899390b36daedb3413bfa17117eb4bab"}]}]}]}

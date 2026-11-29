@@ -1,0 +1,103 @@
+{
+ "source": "Z-Wave JS firmware update definitions (github.com/zwave-js/firmware-updates 8208228_2026-11-12, MIT licence)",
+ "built": "2026-11-29",
+ "format": 1,
+ "manufacturers": {
+  "0x0086": {
+   "brand": "Aeotec",
+   "file": "firmware/0x0086.json",
+   "models": 50,
+   "bytes": 25641
+  },
+  "0x0371": {
+   "brand": "Aeotec",
+   "file": "firmware/0x0371.json",
+   "models": 46,
+   "bytes": 21335
+  },
+  "0x0063": {
+   "brand": "Enbrighten-GE",
+   "file": "firmware/0x0063.json",
+   "models": 61,
+   "bytes": 47557
+  },
+  "0x019b": {
+   "brand": "Heatit Controls",
+   "file": "firmware/0x019b.json",
+   "models": 4,
+   "bytes": 1337
+  },
+  "0x0039": {
+   "brand": "Honeywell",
+   "file": "firmware/0x0039.json",
+   "models": 15,
+   "bytes": 9315
+  },
+  "0x0287": {
+   "brand": "iblinds",
+   "file": "firmware/0x0287.json",
+   "models": 2,
+   "bytes": 1724
+  },
+  "0x031e": {
+   "brand": "Inovelli",
+   "file": "firmware/0x031e.json",
+   "models": 8,
+   "bytes": 7809
+  },
+  "0x001d": {
+   "brand": "Leviton",
+   "file": "firmware/0x001d.json",
+   "models": 5,
+   "bytes": 1560
+  },
+  "0x0466": {
+   "brand": "Nabu Casa",
+   "file": "firmware/0x0466.json",
+   "models": 1,
+   "bytes": 3366
+  },
+  "0x013c": {
+   "brand": "Philio",
+   "file": "firmware/0x013c.json",
+   "models": 1,
+   "bytes": 431
+  },
+  "0x0154": {
+   "brand": "Popp",
+   "file": "firmware/0x0154.json",
+   "models": 3,
+   "bytes": 1109
+  },
+  "0x0159": {
+   "brand": "Qubino",
+   "file": "firmware/0x0159.json",
+   "models": 3,
+   "bytes": 4247
+  },
+  "0x0460": {
+   "brand": "Shelly",
+   "file": "firmware/0x0460.json",
+   "models": 24,
+   "bytes": 61955
+  },
+  "0x0452": {
+   "brand": "Ultraloq",
+   "file": "firmware/0x0452.json",
+   "models": 1,
+   "bytes": 363
+  },
+  "0x0464": {
+   "brand": "Versa",
+   "file": "firmware/0x0464.json",
+   "models": 1,
+   "bytes": 442
+  },
+  "0x027a": {
+   "brand": "Zooz",
+   "file": "firmware/0x027a.json",
+   "models": 74,
+   "bytes": 105820
+  }
+ }
+}
