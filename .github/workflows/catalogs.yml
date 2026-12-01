@@ -1,0 +1,53 @@
+# Weekly refresh of the SHS Doctor catalogs (and on demand: Actions -> "Refresh catalogs" -> Run workflow).
+#  - firmware/  : from the Z-Wave JS firmware update definitions (github.com/zwave-js/firmware-updates)
+#  - libraries/ : jgab's fibaroExtra, EventLib, QwikChild (fingerprints + pinned links, no code)
+# Commits only when a catalog really changed. The device dictionary (manufacturers/) is NOT
+# refreshed here: it changes templates, so it is rebuilt by hand (tools/builddict.js).
+name: Refresh catalogs
+
+on:
+  schedule:
+    - cron: '17 3 * * 1' # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  catalogs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Firmware catalog
+        run: |
+          git clone --depth 1 https://github.com/zwave-js/firmware-updates /tmp/firmware-updates
+          npm install --no-save --prefix /tmp/fwtools json5
+          NODE_PATH=/tmp/fwtools/node_modules node tools/buildfirmware.js /tmp/firmware-updates .
+
+      - name: Library catalog
+        run: |
+          mkdir -p /tmp/jgab
+          for repo in fibemu plua flua TQAE EventRunner5 EventRunner6 EventRunner7 QuickAppManager HC3_mcp hc3-vfs; do
+            git clone --quiet "https://github.com/jangabrielsson/$repo" "/tmp/jgab/$repo" || echo "skipped $repo"
+          done
+          JGAB_REPOS=/tmp/jgab LIB_FOUND=/tmp/found.json python3 tools/libraries/scan.py
+          LIB_FOUND=/tmp/found.json python3 tools/libraries/build.py
+
+      - name: Commit when something changed
+        run: |
+          if git diff --quiet -- firmware libraries; then
+            echo "Catalogs unchanged."
+            exit 0
+          fi
+          git diff --stat -- firmware libraries
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add firmware libraries
+          git commit -m "Catalogs refreshed $(date -u +%Y-%m-%d)"
+          git push

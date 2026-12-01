@@ -61,5 +61,12 @@ for (const [mk, m] of mans) {
   fs.writeFileSync(path.join(OUT, fn), s);
   index.manufacturers[mk] = { brand: m.brand, file: fn, models: m.models.length, bytes: s.length };
 }
+// keep the old date when nothing else changed (so a weekly run commits only real changes)
+try {
+  const before = JSON.parse(fs.readFileSync(path.join(OUT, 'firmware', 'index.json'), 'utf8'));
+  if (before.source === index.source && JSON.stringify(before.manufacturers) === JSON.stringify(index.manufacturers)) {
+    index.built = before.built;
+  }
+} catch {}
 fs.writeFileSync(path.join(OUT, 'firmware', 'index.json'), JSON.stringify(index, null, 1));
 console.log(`files ${files}, upgrades ${ups}, skipped ${skipped}, manufacturers ${mans.size}`);

@@ -36,7 +36,15 @@ for name, detect in DETECT.items():
             'url': f"https://raw.githubusercontent.com/jangabrielsson/{e['repo']}/{e['commit']}/{e['path']}",
         } for e in versions],
     })
-json.dump(catalog, open(os.environ.get('LIB_CATALOG','libraries/catalog.json'), 'w'), indent=1)
+OUT = os.environ.get('LIB_CATALOG', 'libraries/catalog.json')
+# keep the old date when nothing else changed (so a weekly run commits only real changes)
+try:
+    previous = json.load(open(OUT))
+    if previous.get('libraries') == catalog['libraries']:
+        catalog['generated'] = previous.get('generated', catalog['generated'])
+except (OSError, ValueError):
+    pass
+json.dump(catalog, open(OUT, 'w'), indent=1)
 for lib in catalog['libraries']:
     a = next(v for v in lib['versions'] if v['sha'] == lib['approved'])
     print(f"{lib['name']}: {len(lib['versions'])} originals; approved v{a['v']} of {a['date']} ({a['repo']} {a['path']} @ {a['commit'][:8]}, {a['license']})")

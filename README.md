@@ -10,6 +10,15 @@ to explain, check and template device configuration parameters.
 | `index.json` | List of manufacturers (`0xMMMM` id → name, file, number of models, size) |
 | `manufacturers/0xMMMM.json` | All device models of one manufacturer with their configuration parameters |
 | `tools/builddict.js` | Script that regenerates the files from the Z-Wave JS device database |
+| `firmware/` | Firmware catalog (versions, regions, fingerprints, links to the makers' files), from the Z-Wave JS firmware update definitions (`tools/buildfirmware.js`) |
+| `libraries/catalog.json` | jgab's QuickApp libraries: every original version's fingerprint and a pinned link, no code (`tools/libraries/`) |
+
+## Automatic refresh
+
+`.github/workflows/catalogs.yml` rebuilds the **firmware** and **library** catalogs every Monday
+(03:17 UTC) and on demand (GitHub → Actions → "Refresh catalogs" → Run workflow). It commits only
+when a catalog really changed. The **device dictionary** (`manufacturers/`) is not refreshed
+automatically: it changes the templates the Doctor builds, so it is rebuilt by hand.
 
 A QuickApp downloads `index.json` and then only the manufacturer files it needs, e.g.
 `https://raw.githubusercontent.com/GIGS1975/SHS_ZWAVE_DICTIONARY/main/manufacturers/0x010f.json`.
