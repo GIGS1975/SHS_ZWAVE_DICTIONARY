@@ -1,0 +1,528 @@
+{
+ "v": 1,
+ "generated": "2026-12-01",
+ "note": "Facts only: fingerprints (sha256 of the text with LF line ends and no trailing spaces) and pinned links to Jan Gabrielsson's repositories. No library code is copied here.",
+ "settleDays": 14,
+ "libraries": [
+  {
+   "name": "fibaroExtra",
+   "detect": {
+    "version": "fibaro\\.FIBARO_EXTRA\\s*=\\s*[\"\\']v?([\\d.]+)[\"\\']",
+    "also": null
+   },
+   "approved": "668a6731da7fd914a3aefdfa4f3573b78d4982925995e748465d078e36a28952",
+   "versions": [
+    {
+     "v": "0.960",
+     "sha": "40123f4132ccc2d6bd0db31f1de513053e487234684efc5898dd224b60336cc2",
+     "date": "2023-07-21",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "7283e9c36283da8d65b28907cae1e9b7e5c6150d",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/7283e9c36283da8d65b28907cae1e9b7e5c6150d/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "31769b77e5cc8112d30b3418b07a388a0a8b309a9a9cbc9dd5e31bb6aa51c87d",
+     "date": "2023-07-25",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "5424178f1f6a1ba5e670287debdc1227f7b62b67",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/5424178f1f6a1ba5e670287debdc1227f7b62b67/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "2d1d1e542391cad6d2ce509f247eefa21ccac4134b9d379cdb3de4ce30b0e567",
+     "date": "2023-08-25",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "f0f7130c36f58fa287bbd4277f918a7f777488f5",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/f0f7130c36f58fa287bbd4277f918a7f777488f5/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "59056d987ec17ef38259d4dfa80eb8bae4b2a6d6694834aebf090d8cf8e96906",
+     "date": "2023-10-11",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "4d507a9aa436053365f7fcfed78ade4172e63ce1",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/4d507a9aa436053365f7fcfed78ade4172e63ce1/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "0d5b69e356c282f0b90dd317da0159408c9170e9fbd173a46d42392537e08461",
+     "date": "2023-11-17",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "044be1e55a51d07fc999e0d2e6bd776e0994505b",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/044be1e55a51d07fc999e0d2e6bd776e0994505b/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "46958654561b7a05b243623ce92eefc0d34e2c8b214fed282caa9f0394ffdbe0",
+     "date": "2024-03-30",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "56764dc543a6575f2a1a899730f532b375b3e0f7",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/56764dc543a6575f2a1a899730f532b375b3e0f7/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "591d88ab43bf23c1896d27a084a23e6cd6ae40ad34b44956da69441d3d4403d1",
+     "date": "2024-04-28",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "0bfb945b4de12e3aae87bff6cff06f34d8cd3d0b",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/0bfb945b4de12e3aae87bff6cff06f34d8cd3d0b/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.966",
+     "sha": "a10337ade13e3529c2a00491859b30f06b4bc786531fc3e91e9b037585ddf153",
+     "date": "2024-06-01",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "0a875eea06e1089fc1c59468f0b789c86eb11766",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/0a875eea06e1089fc1c59468f0b789c86eb11766/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.966",
+     "sha": "b586e3c38a19859ee683acbefbed2a7ec1e06d41243a3689af2a626452cc7ca9",
+     "date": "2024-09-28",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "a465ec55eb6c5a55a87de1ce6151bb0dee2bf451",
+     "path": "lib/fibaroExtra/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/a465ec55eb6c5a55a87de1ce6151bb0dee2bf451/lib/fibaroExtra/fibaroExtra.lua"
+    },
+    {
+     "v": "0.967",
+     "sha": "a11abe1b830783765c192624af88ac1a631434c4ec1699dfee878a56e1b189af",
+     "date": "2024-12-14",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "530e597b0b0f0db258693a1df8d73608b2acaffd",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/530e597b0b0f0db258693a1df8d73608b2acaffd/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.966",
+     "sha": "70a8880111a780eeafa633a15dedfb30dc2efc8f186aa15bcef6dd63c64904c4",
+     "date": "2025-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "51d7ed57a20fab0a7018b9415931d7f48b038025",
+     "path": "examples/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/51d7ed57a20fab0a7018b9415931d7f48b038025/examples/fibaroExtra.lua"
+    },
+    {
+     "v": "0.967",
+     "sha": "668a6731da7fd914a3aefdfa4f3573b78d4982925995e748465d078e36a28952",
+     "date": "2025-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "51d7ed57a20fab0a7018b9415931d7f48b038025",
+     "path": "lib/fibaroExtra/fibaroExtra.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/51d7ed57a20fab0a7018b9415931d7f48b038025/lib/fibaroExtra/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "7e05cb429a2ad2fa5fc157406e9671544d74dc30135eb095f01248542b6962c4",
+     "date": "2025-03-09",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "d1afd09caa5f819d68cb88558e55abf8b348197e",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/d1afd09caa5f819d68cb88558e55abf8b348197e/fibaroExtra.lua"
+    }
+   ]
+  },
+  {
+   "name": "EventLib",
+   "detect": {
+    "version": "local\\s+_version\\s*=\\s*[\"\\']([\\d.]+)[\"\\']",
+    "also": "EventLib v"
+   },
+   "approved": "2c17081eb798699c2bdcf62ae4bdbe939611d3f54f9fbe86ae2498af9c968b40",
+   "versions": [
+    {
+     "v": "0.5",
+     "sha": "a3e8c36b85c2647f44fe1c39e8513a1cbf5c7d404c97978ed8ef1e52c358b813",
+     "date": "2024-02-12",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "4ff5766fb9d7fd6af70b37b13360a754794cbdbe",
+     "path": "examples/EventAndTriggerLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/4ff5766fb9d7fd6af70b37b13360a754794cbdbe/examples/EventAndTriggerLib.lua"
+    },
+    {
+     "v": "0.5",
+     "sha": "afe04e3ac0c1166344e5691f05348ed6e85940bbbc0736630e3bb076f02939a7",
+     "date": "2024-02-12",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "4ff5766fb9d7fd6af70b37b13360a754794cbdbe",
+     "path": "examples/EventLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/4ff5766fb9d7fd6af70b37b13360a754794cbdbe/examples/EventLib.lua"
+    },
+    {
+     "v": "0.5",
+     "sha": "d8f57c009eafcf979f5013b24a1e55eb5de47dc4a2448929ebd943ff2d25ecb8",
+     "date": "2024-02-12",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "2ce6cb7f540ef80028513b697b61c07179efc463",
+     "path": "examples/EventAndTriggerLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/2ce6cb7f540ef80028513b697b61c07179efc463/examples/EventAndTriggerLib.lua"
+    },
+    {
+     "v": "0.5",
+     "sha": "7045f12852e348c80cccc261180edb11cae44e57938c67a759c0dab53e7f5682",
+     "date": "2024-02-12",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "2ce6cb7f540ef80028513b697b61c07179efc463",
+     "path": "examples/EventLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/2ce6cb7f540ef80028513b697b61c07179efc463/examples/EventLib.lua"
+    },
+    {
+     "v": "0.5",
+     "sha": "901d87745bc413c2236c4f95c895bf61240c71d9ebe8e443ba5c0b64970cb811",
+     "date": "2024-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "75a46cf76a2302c1657be93ca3a4fb634d3c6a00",
+     "path": "examples/EventLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/75a46cf76a2302c1657be93ca3a4fb634d3c6a00/examples/EventLib.lua"
+    },
+    {
+     "v": "0.5",
+     "sha": "0420c0785c37e83f20c4d3af006e6a0a29c140abbd35040a2292409be0095d54",
+     "date": "2024-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "64bfe3e2ebbb8d447bb11b7de8a8ded746d5b3c3",
+     "path": "examples/EventAndTriggerLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/64bfe3e2ebbb8d447bb11b7de8a8ded746d5b3c3/examples/EventAndTriggerLib.lua"
+    },
+    {
+     "v": "0.51",
+     "sha": "abd07378162face21a5d2fa978999890305b7d70f9fc42c8b4a535f6bec98411",
+     "date": "2024-03-11",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "84af6f721c022c743f5a792de8dff228b26c9eee",
+     "path": "examples/EventLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/84af6f721c022c743f5a792de8dff228b26c9eee/examples/EventLib.lua"
+    },
+    {
+     "v": "0.51",
+     "sha": "d740ee7b8b285f8968747818cb0c4ed8b7ba8930d22bed3ff73cd2001306f8c8",
+     "date": "2024-06-01",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "0a875eea06e1089fc1c59468f0b789c86eb11766",
+     "path": "examples/EventAndTriggerLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/0a875eea06e1089fc1c59468f0b789c86eb11766/examples/EventAndTriggerLib.lua"
+    },
+    {
+     "v": "0.51",
+     "sha": "8d1ea4a746b78af41603ce6979d329f6bdc7e50c5b431dec828c5a2eac635f3f",
+     "date": "2025-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "51d7ed57a20fab0a7018b9415931d7f48b038025",
+     "path": "examples/EventAndTriggerLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/51d7ed57a20fab0a7018b9415931d7f48b038025/examples/EventAndTriggerLib.lua"
+    },
+    {
+     "v": "0.51",
+     "sha": "e04790f47b52eea55cfc08b45111f2c5317c44cf1ab1231b4af14f1ab06dda5d",
+     "date": "2025-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "51d7ed57a20fab0a7018b9415931d7f48b038025",
+     "path": "examples/EventLib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/51d7ed57a20fab0a7018b9415931d7f48b038025/examples/EventLib.lua"
+    },
+    {
+     "v": "0.51",
+     "sha": "d4bd705ed916840fc0fab1002fb147f26343df250a937b9e67e8be0dc5e33d8e",
+     "date": "2026-02-25",
+     "repo": "jangabrielsson/plua",
+     "commit": "3216f12ac11d57c2f7bdab7535c1bdc4b2bd5181",
+     "path": "src/lua/fibaro/lib/eventlib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/3216f12ac11d57c2f7bdab7535c1bdc4b2bd5181/src/lua/fibaro/lib/eventlib.lua"
+    },
+    {
+     "v": "0.52",
+     "sha": "be55d53a85f6fd08df2ed406a9ac6b86b1cb1752d047552c0fe3a87f7e0cb399",
+     "date": "2026-03-11",
+     "repo": "jangabrielsson/plua",
+     "commit": "2e3d1ebe595a705254df99d3f0b218c9090152ea",
+     "path": "src/lua/fibaro/lib/eventlib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/2e3d1ebe595a705254df99d3f0b218c9090152ea/src/lua/fibaro/lib/eventlib.lua"
+    },
+    {
+     "v": "0.52",
+     "sha": "2c17081eb798699c2bdcf62ae4bdbe939611d3f54f9fbe86ae2498af9c968b40",
+     "date": "2026-08-13",
+     "repo": "jangabrielsson/plua",
+     "commit": "7fccb937181733fd8ab540148d598527d3a20d03",
+     "path": "src/lua/fibaro/lib/eventlib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/7fccb937181733fd8ab540148d598527d3a20d03/src/lua/fibaro/lib/eventlib.lua"
+    },
+    {
+     "v": "0.52",
+     "sha": "c9135b747407783242ccedc48c8b682a15f622c49bd134fbbb632463abe9bd95",
+     "date": "2026-12-01",
+     "repo": "jangabrielsson/flua",
+     "commit": "e8438e8bca4c2a4665b61dbaaf96904934ecd440",
+     "path": "src/flua/lua/lib/eventlib.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/e8438e8bca4c2a4665b61dbaaf96904934ecd440/src/flua/lua/lib/eventlib.lua"
+    }
+   ]
+  },
+  {
+   "name": "QwikChild",
+   "detect": {
+    "version": "local\\s+VERSION\\s*=\\s*[\"\\']([\\d.]+)[\"\\']",
+    "also": "(?i)QwikAppChild|QwikChild"
+   },
+   "approved": "865b5022a65afaac34bd80024d6be8796b821d97c0726c651d5d54396cfddd68",
+   "versions": [
+    {
+     "v": "1.0",
+     "sha": "75ff8e3f0bd9ee0c1e4b98a1eed9eda2b9917de601d1025e5e5d937cb676688b",
+     "date": "2024-11-15",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "cf449763901e89ee72dd2d4c9173c0ccbbedf08f",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/cf449763901e89ee72dd2d4c9173c0ccbbedf08f/lib/QwikChild.lua"
+    },
+    {
+     "v": "1.0",
+     "sha": "2632a7a8bc1c83e89536cbd2955000fe464c8995d3362d0c4fb4829fb2560862",
+     "date": "2024-12-19",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "24210ed72b3b308cd46e217f052b093af3fd7e53",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/24210ed72b3b308cd46e217f052b093af3fd7e53/lib/QwikChild.lua"
+    },
+    {
+     "v": "1.1",
+     "sha": "50e763863bb0210382ad9b85baa9d0620da38fe40ec6f7bd453e20de3ea2ca0b",
+     "date": "2025-01-05",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "7a14b99e2f11e9ad4db58fb60e013b7b18bae8f1",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/7a14b99e2f11e9ad4db58fb60e013b7b18bae8f1/lib/QwikChild.lua"
+    },
+    {
+     "v": "1.2",
+     "sha": "3a8b3ec6e3f94d04b4de62b9bd0ff274eb18c5d5238b4aca798e041e36dc7e78",
+     "date": "2025-01-15",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "e6b2515d9b6ca5636c8e856aa53c558bb9e57576",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/e6b2515d9b6ca5636c8e856aa53c558bb9e57576/lib/QwikChild.lua"
+    },
+    {
+     "v": "1.2",
+     "sha": "cf052fc4bdeb012145e8b9af2edd65713587f2df43b690e42c1a135659851623",
+     "date": "2025-01-16",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "409c95ce623d63732d3f19d5673d470dd6f32e1e",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/409c95ce623d63732d3f19d5673d470dd6f32e1e/lib/QwikChild.lua"
+    },
+    {
+     "v": "2.0",
+     "sha": "3b0becce2f3ef359d264e8004290c1602eb353610971197d82fc4dd1ce404163",
+     "date": "2025-01-22",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "58fc1d73dc7b702a960ac339a8b50aca1135b6f0",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/58fc1d73dc7b702a960ac339a8b50aca1135b6f0/lib/QwikChild.lua"
+    },
+    {
+     "v": "2.1",
+     "sha": "99f445dfa595f4e31dbac537cd6353b06b60aa7ee6676c4b99d131c479394d17",
+     "date": "2025-02-09",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "9f1663b9b67412c614f1ce4cf3b6137ae54fa90f",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/9f1663b9b67412c614f1ce4cf3b6137ae54fa90f/lib/QwikChild.lua"
+    },
+    {
+     "v": "2.3",
+     "sha": "86c4884e49c1c902fcf70098ebc00374a7669d2a3e5a5e027a547f9369a2dd4c",
+     "date": "2025-02-14",
+     "repo": "jangabrielsson/fibemu",
+     "commit": "51d7ed57a20fab0a7018b9415931d7f48b038025",
+     "path": "lib/QwikChild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/51d7ed57a20fab0a7018b9415931d7f48b038025/lib/QwikChild.lua"
+    },
+    {
+     "v": "2.3",
+     "sha": "af9a57917056b57b318416886c28f7bc63bd5b58d064aaf664f6ac82724ec9e5",
+     "date": "2025-09-03",
+     "repo": "jangabrielsson/plua",
+     "commit": "fe1550d0f0facd842597c1dd420a1034638d7a53",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/fe1550d0f0facd842597c1dd420a1034638d7a53/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.3",
+     "sha": "0c161074751b7ed582de61e7a186ff3d599024bf220eeb1c82f27af8f95fc785",
+     "date": "2025-09-23",
+     "repo": "jangabrielsson/plua",
+     "commit": "9b003e49c25886102e5f5a1e4cabcf367e03c95c",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/9b003e49c25886102e5f5a1e4cabcf367e03c95c/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5",
+     "sha": "b8f54663eac9988d4d4ee70e410099c45a5dc1f35f922bce02117de5050fa436",
+     "date": "2025-09-28",
+     "repo": "jangabrielsson/plua",
+     "commit": "8fcd0c20da4db6f9d697e8c39640cfad29880166",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/8fcd0c20da4db6f9d697e8c39640cfad29880166/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "00d8f6cfc91db702c54de3acf450c6795783062429bf079051f4f7fa1efc78cf",
+     "date": "2025-10-05",
+     "repo": "jangabrielsson/plua",
+     "commit": "c99b7837f6584cf4c4fe76f282b5bb5deb25872d",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/c99b7837f6584cf4c4fe76f282b5bb5deb25872d/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "4d3e3490c94281e020d9e6cd73dcae8e032b5b67f0139a8f852132804f753006",
+     "date": "2025-10-09",
+     "repo": "jangabrielsson/plua",
+     "commit": "98bce562021e73ef827e4fe1ed4554a56e924bdf",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/98bce562021e73ef827e4fe1ed4554a56e924bdf/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "bc8748a2dacc3cd703682457d37484a30fb1f43c57cced7fedf210a59634d0fd",
+     "date": "2026-03-11",
+     "repo": "jangabrielsson/plua",
+     "commit": "77136ecbcea57d8e24a9f7dd6770ea68ab6f50d8",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/77136ecbcea57d8e24a9f7dd6770ea68ab6f50d8/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "b6af89b9f0fdd6fb7738020b500980399450e785a87a008574b16b4db915c497",
+     "date": "2026-03-30",
+     "repo": "jangabrielsson/plua",
+     "commit": "66c719d1963f152e0c160a9fda46bd1fa53f0b46",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/66c719d1963f152e0c160a9fda46bd1fa53f0b46/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "2e6f4237f2e91349242a28e8bffe4abf1048190aad21545a681c18ec4c26e194",
+     "date": "2026-03-31",
+     "repo": "jangabrielsson/plua",
+     "commit": "980435e8a1f0739fb70474f0b9a4413db7acbf29",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/980435e8a1f0739fb70474f0b9a4413db7acbf29/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "d4824cf0fbb1d395698cc3e5a406958d7cd3bcc0ae9738044aa6d5cdf4c8d6ee",
+     "date": "2026-04-24",
+     "repo": "jangabrielsson/plua",
+     "commit": "3fcc1e60e24f4f3b33504ff7577429e1c7c25bec",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/3fcc1e60e24f4f3b33504ff7577429e1c7c25bec/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "59c14aca18ff697733ced1bd5f8987a777941b13e3f3952d64d1679938522dde",
+     "date": "2026-08-13",
+     "repo": "jangabrielsson/plua",
+     "commit": "7fccb937181733fd8ab540148d598527d3a20d03",
+     "path": "src/lua/fibaro/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/plua/7fccb937181733fd8ab540148d598527d3a20d03/src/lua/fibaro/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "865b5022a65afaac34bd80024d6be8796b821d97c0726c651d5d54396cfddd68",
+     "date": "2026-10-20",
+     "repo": "jangabrielsson/flua",
+     "commit": "78892265c3d8b73491f703e1e7bd65ea92edf209",
+     "path": "src/flua/lua/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/78892265c3d8b73491f703e1e7bd65ea92edf209/src/flua/lua/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "e9fe1a7cf39e3af61e99f3b961792a9c8f67532b077ce96290ba1fb6d2dded13",
+     "date": "2026-11-17",
+     "repo": "jangabrielsson/flua",
+     "commit": "0949852147b9a67ef7d4402db46600603079209b",
+     "path": "src/flua/lua/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/0949852147b9a67ef7d4402db46600603079209b/src/flua/lua/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "bd0698d28e75647c99b8050a844051e542273538f8a3a5c99b777ea077cda60f",
+     "date": "2026-11-18",
+     "repo": "jangabrielsson/flua",
+     "commit": "296bebd4b4c51b671fa478bf3c8490aad037c6ec",
+     "path": "src/flua/lua/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/296bebd4b4c51b671fa478bf3c8490aad037c6ec/src/flua/lua/lib/qwikchild.lua"
+    },
+    {
+     "v": "2.5.1",
+     "sha": "9e49343ea41fba135d92699774f86e648f3f7b822b06734972170e8261f09858",
+     "date": "2026-12-01",
+     "repo": "jangabrielsson/flua",
+     "commit": "e8438e8bca4c2a4665b61dbaaf96904934ecd440",
+     "path": "src/flua/lua/lib/qwikchild.lua",
+     "license": "MIT",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/e8438e8bca4c2a4665b61dbaaf96904934ecd440/src/flua/lua/lib/qwikchild.lua"
+    }
+   ]
+  }
+ ]
+}
