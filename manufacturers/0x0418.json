@@ -1,1 +1,1 @@
-{"mfr":"0x0418","name":"UNION COMMUNITY Co., Ltd.","devices":[{"label":"YDL110DZ","desc":"Smart Ashley+Z","match":[{"t":"0x0003","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0418","name":"UNION COMMUNITY Co., Ltd.","devices":[{"label":"YDL110DZ","desc":"Smart Ashley+Z","match":[{"t":"0x0003","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3204/190117Smartlock01UserManual.pdf"}]}

@@ -1,1 +1,1 @@
-{"mfr":"0x017e","name":"Telular","devices":[{"label":"TGFX-HUB1","desc":"FlexHub","match":[{"t":"0x0001","i":"0x0002"}],"params":[]}]}
+{"mfr":"0x017e","name":"Telular","devices":[{"label":"TGFX-HUB1","desc":"FlexHub","match":[{"t":"0x0001","i":"0x0002"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2567/FlexHub%20Installation.pdf"}]}

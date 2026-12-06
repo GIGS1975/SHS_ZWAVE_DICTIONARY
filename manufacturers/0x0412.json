@@ -1,1 +1,1 @@
-{"mfr":"0x0412","name":"Nihon Lock Service Co., Ltd.","devices":[{"label":"LTA-ML","desc":"Z-WAVE_BLE_Converter","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0412","name":"Nihon Lock Service Co., Ltd.","devices":[{"label":"LTA-ML","desc":"Z-WAVE_BLE_Converter","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3329/Manual.pdf"}]}

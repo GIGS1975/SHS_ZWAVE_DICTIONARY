@@ -19,7 +19,7 @@
    "name": "Danfoss",
    "file": "manufacturers/0x0002.json",
    "models": 23,
-   "bytes": 5967
+   "bytes": 6134
   },
   "0x0003": {
    "name": "Schlage",
@@ -43,7 +43,7 @@
    "name": "HomeSeer Technologies",
    "file": "manufacturers/0x000c.json",
    "models": 20,
-   "bytes": 24406
+   "bytes": 25739
   },
   "0x0010": {
    "name": "Residential Control Systems, Inc. (RCS)",
@@ -97,19 +97,19 @@
    "name": "Eaton",
    "file": "manufacturers/0x001a.json",
    "models": 24,
-   "bytes": 18376
+   "bytes": 19502
   },
   "0x001d": {
    "name": "Leviton",
    "file": "manufacturers/0x001d.json",
    "models": 39,
-   "bytes": 12039
+   "bytes": 12980
   },
   "0x001e": {
    "name": "Express Controls",
    "file": "manufacturers/0x001e.json",
    "models": 3,
-   "bytes": 1636
+   "bytes": 1775
   },
   "0x001f": {
    "name": "Scientia Technologies, Inc.",
@@ -133,7 +133,7 @@
    "name": "Flex Automation",
    "file": "manufacturers/0x002c.json",
    "models": 1,
-   "bytes": 1909
+   "bytes": 2059
   },
   "0x0030": {
    "name": "Cytech Technology Pre Ltd.",
@@ -151,13 +151,13 @@
    "name": "Honeywell",
    "file": "manufacturers/0x0039.json",
    "models": 25,
-   "bytes": 18761
+   "bytes": 21029
   },
   "0x003b": {
    "name": "Allegion",
    "file": "manufacturers/0x003b.json",
    "models": 10,
-   "bytes": 10227
+   "bytes": 10783
   },
   "0x0040": {
    "name": "Novar Electrical Devices and Systems (EDS)",
@@ -169,31 +169,31 @@
    "name": "Somfy",
    "file": "manufacturers/0x0047.json",
    "models": 8,
-   "bytes": 1344
+   "bytes": 1670
   },
   "0x004f": {
    "name": "Flex Automation",
    "file": "manufacturers/0x004f.json",
    "models": 7,
-   "bytes": 5044
+   "bytes": 5430
   },
   "0x0059": {
    "name": "Secure Meters (UK) Ltd.",
    "file": "manufacturers/0x0059.json",
    "models": 22,
-   "bytes": 15042
+   "bytes": 16052
   },
   "0x0060": {
    "name": "Everspring",
    "file": "manufacturers/0x0060.json",
    "models": 39,
-   "bytes": 18027
+   "bytes": 19927
   },
   "0x0063": {
    "name": "GE",
    "file": "manufacturers/0x0063.json",
    "models": 142,
-   "bytes": 88937
+   "bytes": 98974
   },
   "0x0064": {
    "name": "Reitz-Group.de",
@@ -205,7 +205,7 @@
    "name": "Good Way Technology Co., Ltd.",
    "file": "manufacturers/0x0068.json",
    "models": 10,
-   "bytes": 5021
+   "bytes": 6105
   },
   "0x006b": {
    "name": "Tricklestar Ltd. (former Empower Controls Ltd.)",
@@ -235,7 +235,7 @@
    "name": "Merten",
    "file": "manufacturers/0x007a.json",
    "models": 15,
-   "bytes": 6049
+   "bytes": 6200
   },
   "0x007e": {
    "name": "Monster Cable",
@@ -247,7 +247,7 @@
    "name": "Logitech",
    "file": "manufacturers/0x007f.json",
    "models": 1,
-   "bytes": 151
+   "bytes": 367
   },
   "0x0080": {
    "name": "DucoTronic",
@@ -265,19 +265,19 @@
    "name": "FortrezZ LLC",
    "file": "manufacturers/0x0084.json",
    "models": 15,
-   "bytes": 8121
+   "bytes": 8531
   },
   "0x0085": {
    "name": "Fakro",
    "file": "manufacturers/0x0085.json",
    "models": 18,
-   "bytes": 7521
+   "bytes": 7818
   },
   "0x0086": {
    "name": "AEON Labs",
    "file": "manufacturers/0x0086.json",
    "models": 59,
-   "bytes": 202771
+   "bytes": 207286
   },
   "0x0089": {
    "name": "Team Precision PCL",
@@ -295,19 +295,19 @@
    "name": "Trane Corporation",
    "file": "manufacturers/0x008b.json",
    "models": 16,
-   "bytes": 35721
+   "bytes": 36551
   },
   "0x008c": {
    "name": "Vera Control",
    "file": "manufacturers/0x008c.json",
    "models": 12,
-   "bytes": 1255
+   "bytes": 2564
   },
   "0x0090": {
    "name": "Baldwin",
    "file": "manufacturers/0x0090.json",
    "models": 15,
-   "bytes": 100134
+   "bytes": 101117
   },
   "0x0091": {
    "name": "Kamstrup A/S",
@@ -325,7 +325,7 @@
    "name": "Alarm.com",
    "file": "manufacturers/0x0094.json",
    "models": 12,
-   "bytes": 1312
+   "bytes": 3088
   },
   "0x0095": {
    "name": "Qees",
@@ -355,13 +355,13 @@
    "name": "GreenWave Reality Inc.",
    "file": "manufacturers/0x0099.json",
    "models": 6,
-   "bytes": 3393
+   "bytes": 3554
   },
   "0x009b": {
    "name": "2gig Technologies Inc.",
    "file": "manufacturers/0x009b.json",
    "models": 3,
-   "bytes": 427
+   "bytes": 723
   },
   "0x009e": {
    "name": "Adventure Interactive",
@@ -391,7 +391,7 @@
    "name": "iControl",
    "file": "manufacturers/0x0106.json",
    "models": 4,
-   "bytes": 464
+   "bytes": 935
   },
   "0x0107": {
    "name": "MegaChips",
@@ -403,25 +403,25 @@
    "name": "D-Link",
    "file": "manufacturers/0x0108.json",
    "models": 8,
-   "bytes": 5988
+   "bytes": 6944
   },
   "0x0109": {
    "name": "Vision Security",
    "file": "manufacturers/0x0109.json",
    "models": 48,
-   "bytes": 12019
+   "bytes": 16197
   },
   "0x010a": {
    "name": "Vitrum",
    "file": "manufacturers/0x010a.json",
    "models": 12,
-   "bytes": 6189
+   "bytes": 7046
   },
   "0x010b": {
    "name": "Sharp",
    "file": "manufacturers/0x010b.json",
    "models": 7,
-   "bytes": 2703
+   "bytes": 3696
   },
   "0x010c": {
    "name": "There Corporation",
@@ -433,13 +433,13 @@
    "name": "Poly-control",
    "file": "manufacturers/0x010e.json",
    "models": 4,
-   "bytes": 4253
+   "bytes": 4544
   },
   "0x010f": {
    "name": "Fibargroup",
    "file": "manufacturers/0x010f.json",
    "models": 51,
-   "bytes": 269075
+   "bytes": 273568
   },
   "0x0110": {
    "name": "Frostdale",
@@ -457,7 +457,7 @@
    "name": "MITSUMI",
    "file": "manufacturers/0x0112.json",
    "models": 2,
-   "bytes": 225
+   "bytes": 495
   },
   "0x0113": {
    "name": "Evolve",
@@ -475,7 +475,7 @@
    "name": "Z-Wave.Me",
    "file": "manufacturers/0x0115.json",
    "models": 21,
-   "bytes": 40046
+   "bytes": 40516
   },
   "0x0116": {
    "name": "Chromagic Technologies Corporation",
@@ -487,25 +487,25 @@
    "name": "Abilia",
    "file": "manufacturers/0x0117.json",
    "models": 1,
-   "bytes": 144
+   "bytes": 365
   },
   "0x0118": {
    "name": "TKB Home",
    "file": "manufacturers/0x0118.json",
    "models": 26,
-   "bytes": 17770
+   "bytes": 18040
   },
   "0x011a": {
    "name": "Wenzhou MTLC Electric Appliances Co., Ltd.",
    "file": "manufacturers/0x011a.json",
    "models": 17,
-   "bytes": 6763
+   "bytes": 7037
   },
   "0x011b": {
    "name": "Connected Object",
    "file": "manufacturers/0x011b.json",
    "models": 1,
-   "bytes": 142
+   "bytes": 273
   },
   "0x011f": {
    "name": "Schlage",
@@ -529,7 +529,7 @@
    "name": "IWATSU",
    "file": "manufacturers/0x0123.json",
    "models": 9,
-   "bytes": 1030
+   "bytes": 1462
   },
   "0x0125": {
    "name": "Motion Control Systems",
@@ -547,7 +547,7 @@
    "name": "DMP (Digital Monitoring Products)",
    "file": "manufacturers/0x0127.json",
    "models": 2,
-   "bytes": 243
+   "bytes": 535
   },
   "0x0128": {
    "name": "Prodrive Technologies",
@@ -559,31 +559,31 @@
    "name": "ASSA ABLOY",
    "file": "manufacturers/0x0129.json",
    "models": 79,
-   "bytes": 107492
+   "bytes": 116315
   },
   "0x012a": {
    "name": "Qolsys",
    "file": "manufacturers/0x012a.json",
    "models": 8,
-   "bytes": 4851
+   "bytes": 5881
   },
   "0x0130": {
    "name": "Quby",
    "file": "manufacturers/0x0130.json",
    "models": 4,
-   "bytes": 1813
+   "bytes": 2083
   },
   "0x0131": {
    "name": "Zipato",
    "file": "manufacturers/0x0131.json",
    "models": 24,
-   "bytes": 19104
+   "bytes": 19884
   },
   "0x0133": {
    "name": "Netgear",
    "file": "manufacturers/0x0133.json",
    "models": 1,
-   "bytes": 163
+   "bytes": 299
   },
   "0x0135": {
    "name": "ZyXEL",
@@ -595,7 +595,7 @@
    "name": "Systech Corporation",
    "file": "manufacturers/0x0136.json",
    "models": 1,
-   "bytes": 156
+   "bytes": 339
   },
   "0x0137": {
    "name": "FollowGood Technology Company Ltd.",
@@ -607,7 +607,7 @@
    "name": "BRK Brands, Inc.",
    "file": "manufacturers/0x0138.json",
    "models": 4,
-   "bytes": 1983
+   "bytes": 2256
   },
   "0x0139": {
    "name": "KlickH Pvt Ltd.",
@@ -625,13 +625,13 @@
    "name": "Safe Grow",
    "file": "manufacturers/0x013c.json",
    "models": 46,
-   "bytes": 54749
+   "bytes": 57754
   },
   "0x0140": {
    "name": "Computime",
    "file": "manufacturers/0x0140.json",
    "models": 2,
-   "bytes": 1700
+   "bytes": 1965
   },
   "0x0144": {
    "name": "Applied Micro Electronics \"AME\" BV",
@@ -655,97 +655,97 @@
    "name": "Z-Wave.me",
    "file": "manufacturers/0x0147.json",
    "models": 5,
-   "bytes": 641
+   "bytes": 795
   },
   "0x0148": {
    "name": "Eurotronics",
    "file": "manufacturers/0x0148.json",
    "models": 6,
-   "bytes": 4380
+   "bytes": 4567
   },
   "0x0149": {
    "name": "wiDom",
    "file": "manufacturers/0x0149.json",
    "models": 11,
-   "bytes": 22575
+   "bytes": 22831
   },
   "0x014a": {
    "name": "Ecolink",
    "file": "manufacturers/0x014a.json",
    "models": 20,
-   "bytes": 13238
+   "bytes": 15205
   },
   "0x014d": {
    "name": "Enblink Co. Ltd.",
    "file": "manufacturers/0x014d.json",
    "models": 5,
-   "bytes": 538
+   "bytes": 1078
   },
   "0x014f": {
    "name": "Nortek Security & Control LLC",
    "file": "manufacturers/0x014f.json",
    "models": 32,
-   "bytes": 16538
+   "bytes": 17908
   },
   "0x0150": {
    "name": "SmartThings, Inc.",
    "file": "manufacturers/0x0150.json",
    "models": 5,
-   "bytes": 700
+   "bytes": 1369
   },
   "0x0151": {
    "name": "Sercomm Corp",
    "file": "manufacturers/0x0151.json",
    "models": 5,
-   "bytes": 650
+   "bytes": 1080
   },
   "0x0152": {
    "name": "UFairy G.R. Tech",
    "file": "manufacturers/0x0152.json",
    "models": 10,
-   "bytes": 1149
+   "bytes": 1849
   },
   "0x0154": {
    "name": "Popp & Co",
    "file": "manufacturers/0x0154.json",
    "models": 25,
-   "bytes": 23003
+   "bytes": 23086
   },
   "0x0156": {
    "name": "Vivint",
    "file": "manufacturers/0x0156.json",
    "models": 4,
-   "bytes": 853
+   "bytes": 1345
   },
   "0x0157": {
    "name": "EcoNet Controls",
    "file": "manufacturers/0x0157.json",
    "models": 4,
-   "bytes": 495
+   "bytes": 790
   },
   "0x0159": {
    "name": "Qubino",
    "file": "manufacturers/0x0159.json",
    "models": 30,
-   "bytes": 74406
+   "bytes": 74742
   },
   "0x015a": {
    "name": "Jin Tao Bao",
    "file": "manufacturers/0x015a.json",
    "models": 4,
-   "bytes": 1726
+   "bytes": 2018
   },
   "0x015b": {
    "name": "LG Electronics",
    "file": "manufacturers/0x015b.json",
    "models": 3,
-   "bytes": 339
+   "bytes": 754
   },
   "0x015d": {
    "name": "Willis Electric Co., Ltd.",
    "file": "manufacturers/0x015d.json",
    "models": 36,
-   "bytes": 11846
+   "bytes": 15196
   },
   "0x015e": {
    "name": "Locstar Technology Co., Ltd.",
@@ -757,13 +757,13 @@
    "name": "McoHome Technology Co., Ltd.",
    "file": "manufacturers/0x015f.json",
    "models": 44,
-   "bytes": 98937
+   "bytes": 99906
   },
   "0x0160": {
    "name": "Essence Security",
    "file": "manufacturers/0x0160.json",
    "models": 1,
-   "bytes": 157
+   "bytes": 360
   },
   "0x0162": {
    "name": "HomeScenario",
@@ -787,13 +787,13 @@
    "name": "CBCC Domotique SAS",
    "file": "manufacturers/0x0166.json",
    "models": 5,
-   "bytes": 2873
+   "bytes": 3191
   },
   "0x0167": {
    "name": "SecureNet Technologies",
    "file": "manufacturers/0x0167.json",
    "models": 2,
-   "bytes": 353
+   "bytes": 682
   },
   "0x0169": {
    "name": "Bönig und Kallenbach oHG",
@@ -805,19 +805,19 @@
    "name": "Fantem",
    "file": "manufacturers/0x016a.json",
    "models": 15,
-   "bytes": 48649
+   "bytes": 49792
   },
   "0x0242": {
    "name": "KDDI CORPORATION",
    "file": "manufacturers/0x0242.json",
    "models": 2,
-   "bytes": 1699
+   "bytes": 1987
   },
   "0x016b": {
    "name": "Echostar",
    "file": "manufacturers/0x016b.json",
    "models": 1,
-   "bytes": 129
+   "bytes": 278
   },
   "0x016d": {
    "name": "Guangzhou Ruixiang M&E Co., Ltd.",
@@ -829,67 +829,67 @@
    "name": "Powerhouse Dynamics",
    "file": "manufacturers/0x0170.json",
    "models": 1,
-   "bytes": 148
+   "bytes": 312
   },
   "0x0171": {
    "name": "WeBeHome AB",
    "file": "manufacturers/0x0171.json",
    "models": 2,
-   "bytes": 241
+   "bytes": 415
   },
   "0x0172": {
    "name": "PassivSystems Ltd.",
    "file": "manufacturers/0x0172.json",
    "models": 1,
-   "bytes": 154
+   "bytes": 296
   },
   "0x0173": {
    "name": "Leak Intelligence, LLC",
    "file": "manufacturers/0x0173.json",
    "models": 3,
-   "bytes": 823
+   "bytes": 1290
   },
   "0x0175": {
    "name": "Devolo",
    "file": "manufacturers/0x0175.json",
    "models": 17,
-   "bytes": 30036
+   "bytes": 31444
   },
   "0x0176": {
    "name": "Telldus Technologies AB",
    "file": "manufacturers/0x0176.json",
    "models": 4,
-   "bytes": 3809
+   "bytes": 3930
   },
   "0x0178": {
    "name": "Nexia Home Intelligence",
    "file": "manufacturers/0x0178.json",
    "models": 6,
-   "bytes": 11255
+   "bytes": 11676
   },
   "0x0179": {
    "name": "ConnectHome",
    "file": "manufacturers/0x0179.json",
    "models": 3,
-   "bytes": 4028
+   "bytes": 4083
   },
   "0x017c": {
    "name": "EbV",
    "file": "manufacturers/0x017c.json",
    "models": 2,
-   "bytes": 479
+   "bytes": 638
   },
   "0x017e": {
    "name": "Telular",
    "file": "manufacturers/0x017e.json",
    "models": 1,
-   "bytes": 134
+   "bytes": 271
   },
   "0x017f": {
    "name": "Wink Inc.",
    "file": "manufacturers/0x017f.json",
    "models": 4,
-   "bytes": 3106
+   "bytes": 3520
   },
   "0x0182": {
    "name": "Securifi Ltd.",
@@ -907,7 +907,7 @@
    "name": "Dragon Tech Industrial, Ltd.",
    "file": "manufacturers/0x0184.json",
    "models": 5,
-   "bytes": 1880
+   "bytes": 2167
   },
   "0x0185": {
    "name": "Ningbo Sentek Electronics Co., Ltd.",
@@ -919,31 +919,31 @@
    "name": "Ness Corporation Pty Ltd.",
    "file": "manufacturers/0x0189.json",
    "models": 2,
-   "bytes": 2094
+   "bytes": 2364
   },
   "0x018b": {
    "name": "Grib",
    "file": "manufacturers/0x018b.json",
    "models": 4,
-   "bytes": 457
+   "bytes": 1027
   },
   "0x018c": {
    "name": "Dawon",
    "file": "manufacturers/0x018c.json",
    "models": 7,
-   "bytes": 2702
+   "bytes": 3269
   },
   "0x018e": {
    "name": "Climax Technology, Ltd.",
    "file": "manufacturers/0x018e.json",
    "models": 24,
-   "bytes": 3088
+   "bytes": 6302
   },
   "0x018f": {
    "name": "Focal Point Ltd.",
    "file": "manufacturers/0x018f.json",
    "models": 1,
-   "bytes": 3497
+   "bytes": 3630
   },
   "0x0190": {
    "name": "Building 36 Technologies",
@@ -955,31 +955,31 @@
    "name": "Universal Devices, Inc",
    "file": "manufacturers/0x0193.json",
    "models": 3,
-   "bytes": 495
+   "bytes": 879
   },
   "0x0194": {
    "name": "Clare Controls",
    "file": "manufacturers/0x0194.json",
    "models": 2,
-   "bytes": 255
+   "bytes": 567
   },
   "0x0195": {
    "name": "M2M Solution",
    "file": "manufacturers/0x0195.json",
    "models": 1,
-   "bytes": 140
+   "bytes": 279
   },
   "0x0196": {
    "name": "Bellatrix Systems, Inc.",
    "file": "manufacturers/0x0196.json",
    "models": 1,
-   "bytes": 170
+   "bytes": 310
   },
   "0x0198": {
    "name": "Venstar Inc.",
    "file": "manufacturers/0x0198.json",
    "models": 1,
-   "bytes": 175
+   "bytes": 307
   },
   "0x0199": {
    "name": "Wireless Maingate AB",
@@ -991,49 +991,49 @@
    "name": "Sensative AB",
    "file": "manufacturers/0x019a.json",
    "models": 5,
-   "bytes": 9023
+   "bytes": 9706
   },
   "0x019b": {
    "name": "Heatit",
    "file": "manufacturers/0x019b.json",
    "models": 27,
-   "bytes": 45068
+   "bytes": 46474
   },
   "0x019c": {
    "name": "Amdocs",
    "file": "manufacturers/0x019c.json",
    "models": 1,
-   "bytes": 138
+   "bytes": 314
   },
   "0x019d": {
    "name": "MOBILUS MOTOR Spółka z o.o.",
    "file": "manufacturers/0x019d.json",
    "models": 2,
-   "bytes": 711
+   "bytes": 858
   },
   "0x019e": {
    "name": "iEXERGY GmbH",
    "file": "manufacturers/0x019e.json",
    "models": 1,
-   "bytes": 206
+   "bytes": 338
   },
   "0x019f": {
    "name": "Webee Life",
    "file": "manufacturers/0x019f.json",
    "models": 1,
-   "bytes": 134
+   "bytes": 294
   },
   "0x0200": {
    "name": "Cloud Media",
    "file": "manufacturers/0x0200.json",
    "models": 2,
-   "bytes": 946
+   "bytes": 1101
   },
   "0x0201": {
    "name": "Samsung Electronics Co., Ltd.",
    "file": "manufacturers/0x0201.json",
    "models": 11,
-   "bytes": 1296
+   "bytes": 2834
   },
   "0x0202": {
    "name": "Monoprice",
@@ -1045,13 +1045,13 @@
    "name": "Forest Group Nederland B.V",
    "file": "manufacturers/0x0207.json",
    "models": 1,
-   "bytes": 164
+   "bytes": 331
   },
   "0x0208": {
    "name": "HANK Electronics Ltd.",
    "file": "manufacturers/0x0208.json",
    "models": 15,
-   "bytes": 17286
+   "bytes": 18074
   },
   "0x020e": {
    "name": "Domitech Products, LLC",
@@ -1063,7 +1063,7 @@
    "name": "GATEMAN",
    "file": "manufacturers/0x0212.json",
    "models": 3,
-   "bytes": 1130
+   "bytes": 1564
   },
   "0x0214": {
    "name": "Kaipule Technology Co., Ltd.",
@@ -1075,79 +1075,79 @@
    "name": "Strattec Advanced Logic, LLC",
    "file": "manufacturers/0x0217.json",
    "models": 4,
-   "bytes": 454
+   "bytes": 1075
   },
   "0x021c": {
    "name": "Shenzhen iSurpass Technology Co., Ltd.",
    "file": "manufacturers/0x021c.json",
    "models": 8,
-   "bytes": 870
+   "bytes": 1006
   },
   "0x021d": {
    "name": "Shenzhen Kaadas Intelligent Technology Co., Ltd.",
    "file": "manufacturers/0x021d.json",
    "models": 6,
-   "bytes": 2888
+   "bytes": 3648
   },
   "0x021f": {
    "name": "Elexa Consumer Products Inc.",
    "file": "manufacturers/0x021f.json",
    "models": 10,
-   "bytes": 8877
+   "bytes": 9325
   },
   "0x0221": {
    "name": "HOSEOTELNET",
    "file": "manufacturers/0x0221.json",
    "models": 1,
-   "bytes": 149
+   "bytes": 274
   },
   "0x0222": {
    "name": "MCT CO., Ltd.",
    "file": "manufacturers/0x0222.json",
    "models": 1,
-   "bytes": 138
+   "bytes": 293
   },
   "0x0223": {
    "name": "DTV Research Unipessoal, Lda",
    "file": "manufacturers/0x0223.json",
    "models": 2,
-   "bytes": 265
+   "bytes": 567
   },
   "0x0224": {
    "name": "LifeShield, LLC",
    "file": "manufacturers/0x0224.json",
    "models": 2,
-   "bytes": 240
+   "bytes": 563
   },
   "0x0227": {
    "name": "NEVOTON",
    "file": "manufacturers/0x0227.json",
    "models": 1,
-   "bytes": 159
+   "bytes": 312
   },
   "0x022a": {
    "name": "TIMEVALVE, Inc.",
    "file": "manufacturers/0x022a.json",
    "models": 1,
-   "bytes": 414
+   "bytes": 551
   },
   "0x022c": {
    "name": "LG U+",
    "file": "manufacturers/0x022c.json",
    "models": 3,
-   "bytes": 676
+   "bytes": 1061
   },
   "0x022d": {
    "name": "Mercury Corporation",
    "file": "manufacturers/0x022d.json",
    "models": 3,
-   "bytes": 355
+   "bytes": 786
   },
   "0x022e": {
    "name": "Samsung SDS",
    "file": "manufacturers/0x022e.json",
    "models": 7,
-   "bytes": 1184
+   "bytes": 2088
   },
   "0x0230": {
    "name": "Alphonsus Tech",
@@ -1159,85 +1159,85 @@
    "name": "MODACOM CO., Ltd.",
    "file": "manufacturers/0x0232.json",
    "models": 1,
-   "bytes": 149
+   "bytes": 300
   },
   "0x0233": {
    "name": "eZEX Corporation",
    "file": "manufacturers/0x0233.json",
    "models": 4,
-   "bytes": 790
+   "bytes": 1358
   },
   "0x0234": {
    "name": "Logic Group",
    "file": "manufacturers/0x0234.json",
    "models": 13,
-   "bytes": 79342
+   "bytes": 79613
   },
   "0x0236": {
    "name": "Bandi Comm Tech Inc.",
    "file": "manufacturers/0x0236.json",
    "models": 1,
-   "bytes": 145
+   "bytes": 313
   },
   "0x0238": {
    "name": "Milanity, Inc.",
    "file": "manufacturers/0x0238.json",
    "models": 1,
-   "bytes": 144
+   "bytes": 293
   },
   "0x0239": {
    "name": "Stelpro",
    "file": "manufacturers/0x0239.json",
    "models": 1,
-   "bytes": 142
+   "bytes": 276
   },
   "0x023a": {
    "name": "KUMHO ELECTRIC, INC",
    "file": "manufacturers/0x023a.json",
    "models": 1,
-   "bytes": 148
+   "bytes": 282
   },
   "0x023b": {
    "name": "ROC-Connect, Inc.",
    "file": "manufacturers/0x023b.json",
    "models": 1,
-   "bytes": 161
+   "bytes": 296
   },
   "0x023c": {
    "name": "SafeTech Products",
    "file": "manufacturers/0x023c.json",
    "models": 2,
-   "bytes": 245
+   "bytes": 550
   },
   "0x023d": {
    "name": "Honest Technology Co., Ltd.",
    "file": "manufacturers/0x023d.json",
    "models": 1,
-   "bytes": 155
+   "bytes": 294
   },
   "0x023f": {
    "name": "Control4 Corporation",
    "file": "manufacturers/0x023f.json",
    "models": 4,
-   "bytes": 688
+   "bytes": 1292
   },
   "0x0240": {
    "name": "Technicolor",
    "file": "manufacturers/0x0240.json",
    "models": 2,
-   "bytes": 231
+   "bytes": 531
   },
   "0x0241": {
    "name": "NEEO AG",
    "file": "manufacturers/0x0241.json",
    "models": 1,
-   "bytes": 148
+   "bytes": 301
   },
   "0x0244": {
    "name": "Athom BV",
    "file": "manufacturers/0x0244.json",
    "models": 1,
-   "bytes": 129
+   "bytes": 258
   },
   "0x0245": {
    "name": "permundo GmbH",
@@ -1249,67 +1249,67 @@
    "name": "CentraLite Systems, Inc",
    "file": "manufacturers/0x0246.json",
    "models": 1,
-   "bytes": 150
+   "bytes": 299
   },
   "0x0248": {
    "name": "neusta next GmbH & Co. KG",
    "file": "manufacturers/0x0248.json",
    "models": 2,
-   "bytes": 350
+   "bytes": 489
   },
   "0x0249": {
    "name": "Art Andersen",
    "file": "manufacturers/0x0249.json",
    "models": 2,
-   "bytes": 643
+   "bytes": 942
   },
   "0x024a": {
    "name": "BTSTAR(HK) TECHNOLOGY COMPANY Ltd.",
    "file": "manufacturers/0x024a.json",
    "models": 1,
-   "bytes": 161
+   "bytes": 304
   },
   "0x024b": {
    "name": "Huawei Technologies Co., Ltd.",
    "file": "manufacturers/0x024b.json",
    "models": 1,
-   "bytes": 183
+   "bytes": 359
   },
   "0x024c": {
    "name": "Gas Keeper",
    "file": "manufacturers/0x024c.json",
    "models": 2,
-   "bytes": 379
+   "bytes": 646
   },
   "0x024d": {
    "name": "Z-works Inc.",
    "file": "manufacturers/0x024d.json",
    "models": 3,
-   "bytes": 691
+   "bytes": 1125
   },
   "0x024e": {
    "name": "zConnect",
    "file": "manufacturers/0x024e.json",
    "models": 1,
-   "bytes": 8949
+   "bytes": 9045
   },
   "0x024f": {
    "name": "SE Devices",
    "file": "manufacturers/0x024f.json",
    "models": 6,
-   "bytes": 8852
+   "bytes": 9560
   },
   "0x0255": {
    "name": "Remote Technologies Incorporated",
    "file": "manufacturers/0x0255.json",
    "models": 1,
-   "bytes": 170
+   "bytes": 327
   },
   "0x0257": {
    "name": "PARATECH",
    "file": "manufacturers/0x0257.json",
    "models": 1,
-   "bytes": 133
+   "bytes": 277
   },
   "0x0258": {
    "name": "Shenzhen Neo Electronics Co., Ltd.",
@@ -1321,13 +1321,13 @@
    "name": "Starkoff",
    "file": "manufacturers/0x0259.json",
    "models": 2,
-   "bytes": 221
+   "bytes": 497
   },
   "0x025b": {
    "name": "AdTrustMedia LLC dba: eZLO",
    "file": "manufacturers/0x025b.json",
    "models": 5,
-   "bytes": 2343
+   "bytes": 3029
   },
   "0x025d": {
    "name": "Contec / Da Vinci",
@@ -1339,7 +1339,7 @@
    "name": "Shenzhen Heiman Technology Co., Ltd.",
    "file": "manufacturers/0x0260.json",
    "models": 13,
-   "bytes": 1341
+   "bytes": 2043
   },
   "0x0261": {
    "name": "KOOL KONCEPTS",
@@ -1351,55 +1351,55 @@
    "name": "Taiwan Fu Hsing Industrial Co., Ltd.",
    "file": "manufacturers/0x0262.json",
    "models": 2,
-   "bytes": 272
+   "bytes": 544
   },
   "0x0265": {
    "name": "StarVedia",
    "file": "manufacturers/0x0265.json",
    "models": 4,
-   "bytes": 496
+   "bytes": 1051
   },
   "0x0266": {
    "name": "Siterwell Technology HK Co., Ltd.",
    "file": "manufacturers/0x0266.json",
    "models": 6,
-   "bytes": 639
+   "bytes": 1369
   },
   "0x0267": {
    "name": "SimonTech S.L.U",
    "file": "manufacturers/0x0267.json",
    "models": 11,
-   "bytes": 20771
+   "bytes": 21923
   },
   "0x0268": {
    "name": "Nexa Trading AB",
    "file": "manufacturers/0x0268.json",
    "models": 2,
-   "bytes": 1565
+   "bytes": 1697
   },
   "0x026b": {
    "name": "Ei Electronics",
    "file": "manufacturers/0x026b.json",
    "models": 1,
-   "bytes": 166
+   "bytes": 303
   },
   "0x026e": {
    "name": "Springs Window Fashions",
    "file": "manufacturers/0x026e.json",
    "models": 6,
-   "bytes": 687
+   "bytes": 1389
   },
   "0x026f": {
    "name": "FireAngel",
    "file": "manufacturers/0x026f.json",
    "models": 2,
-   "bytes": 302
+   "bytes": 584
   },
   "0x0270": {
    "name": "Custos",
    "file": "manufacturers/0x0270.json",
    "models": 1,
-   "bytes": 4673
+   "bytes": 4795
   },
   "0x0271": {
    "name": "STEINEL GmbH",
@@ -1411,13 +1411,13 @@
    "name": "Dune-HD",
    "file": "manufacturers/0x0272.json",
    "models": 1,
-   "bytes": 139
+   "bytes": 307
   },
   "0x0273": {
    "name": "LG Innotek",
    "file": "manufacturers/0x0273.json",
    "models": 1,
-   "bytes": 336
+   "bytes": 481
   },
   "0x0276": {
    "name": "Systemair Sverige AB",
@@ -1429,49 +1429,49 @@
    "name": "Pixela Corporation",
    "file": "manufacturers/0x0277.json",
    "models": 1,
-   "bytes": 153
+   "bytes": 283
   },
   "0x027a": {
    "name": "Zooz",
    "file": "manufacturers/0x027a.json",
    "models": 64,
-   "bytes": 234321
+   "bytes": 239959
   },
   "0x027b": {
    "name": "White Rabbit",
    "file": "manufacturers/0x027b.json",
    "models": 1,
-   "bytes": 157
+   "bytes": 329
   },
   "0x027e": {
    "name": "Nokia",
    "file": "manufacturers/0x027e.json",
    "models": 1,
-   "bytes": 176
+   "bytes": 347
   },
   "0x0280": {
    "name": "Chuango Security Technology Corporation",
    "file": "manufacturers/0x0280.json",
    "models": 1,
-   "bytes": 168
+   "bytes": 330
   },
   "0x0283": {
    "name": "TP-Link Technologies Co., Ltd.",
    "file": "manufacturers/0x0283.json",
    "models": 1,
-   "bytes": 211
+   "bytes": 355
   },
   "0x0285": {
    "name": "CONNECTION TECHNOLOGY SYSTEMS",
    "file": "manufacturers/0x0285.json",
    "models": 1,
-   "bytes": 148
+   "bytes": 293
   },
   "0x0286": {
    "name": "Shenzhen Easyhome Technology Co., Ltd.",
    "file": "manufacturers/0x0286.json",
    "models": 2,
-   "bytes": 292
+   "bytes": 547
   },
   "0x0287": {
    "name": "HAB Home Intelligence, LLC",
@@ -1483,61 +1483,61 @@
    "name": "Askey Computer Corp.",
    "file": "manufacturers/0x028a.json",
    "models": 1,
-   "bytes": 149
+   "bytes": 276
   },
   "0x028c": {
    "name": "Powerley",
    "file": "manufacturers/0x028c.json",
    "models": 2,
-   "bytes": 2184
+   "bytes": 2417
   },
   "0x0293": {
    "name": "Home controls",
    "file": "manufacturers/0x0293.json",
    "models": 11,
-   "bytes": 1262
+   "bytes": 2407
   },
   "0x0295": {
    "name": "fifthplay nv",
    "file": "manufacturers/0x0295.json",
    "models": 1,
-   "bytes": 146
+   "bytes": 303
   },
   "0x0296": {
    "name": "OBLO LIVING LLC",
    "file": "manufacturers/0x0296.json",
    "models": 2,
-   "bytes": 256
+   "bytes": 537
   },
   "0x0299": {
    "name": "TechniSat Digital GmbH",
    "file": "manufacturers/0x0299.json",
    "models": 12,
-   "bytes": 6121
+   "bytes": 7255
   },
   "0x029a": {
    "name": "Scout Alarm",
    "file": "manufacturers/0x029a.json",
    "models": 1,
-   "bytes": 141
+   "bytes": 305
   },
   "0x029c": {
    "name": "SoftAtHome",
    "file": "manufacturers/0x029c.json",
    "models": 1,
-   "bytes": 137
+   "bytes": 261
   },
   "0x029f": {
    "name": "AMADAS Co., Ltd.",
    "file": "manufacturers/0x029f.json",
    "models": 1,
-   "bytes": 328
+   "bytes": 473
   },
   "0x0300": {
    "name": "LEEDARSON LIGHTING CO., Ltd.",
    "file": "manufacturers/0x0300.json",
    "models": 3,
-   "bytes": 3180
+   "bytes": 3669
   },
   "0x0301": {
    "name": "Seco",
@@ -1549,25 +1549,25 @@
    "name": "MYHOMEBOX B.V.",
    "file": "manufacturers/0x0304.json",
    "models": 1,
-   "bytes": 144
+   "bytes": 274
   },
   "0x0307": {
    "name": "SATCO Products, Inc.",
    "file": "manufacturers/0x0307.json",
    "models": 2,
-   "bytes": 1103
+   "bytes": 1381
   },
   "0x030a": {
    "name": "Dooya",
    "file": "manufacturers/0x030a.json",
    "models": 1,
-   "bytes": 1758
+   "bytes": 1875
   },
   "0x030c": {
    "name": "Verizon",
    "file": "manufacturers/0x030c.json",
    "models": 1,
-   "bytes": 151
+   "bytes": 294
   },
   "0x030d": {
    "name": "Hampoo",
@@ -1585,73 +1585,73 @@
    "name": "NIE Technology Co., Ltd.",
    "file": "manufacturers/0x0312.json",
    "models": 47,
-   "bytes": 49377
+   "bytes": 53321
   },
   "0x0313": {
    "name": "Hoppe",
    "file": "manufacturers/0x0313.json",
    "models": 2,
-   "bytes": 608
+   "bytes": 927
   },
   "0x0315": {
    "name": "zwaveproducts.com",
    "file": "manufacturers/0x0315.json",
    "models": 6,
-   "bytes": 2627
+   "bytes": 2911
   },
   "0x0318": {
    "name": "SBCK Corp.",
    "file": "manufacturers/0x0318.json",
    "models": 1,
-   "bytes": 124
+   "bytes": 273
   },
   "0x031c": {
    "name": "Ilevia srl",
    "file": "manufacturers/0x031c.json",
    "models": 1,
-   "bytes": 143
+   "bytes": 264
   },
   "0x031d": {
    "name": "Z-Wave Alliance",
    "file": "manufacturers/0x031d.json",
    "models": 1,
-   "bytes": 161
+   "bytes": 351
   },
   "0x031e": {
    "name": "Inovelli",
    "file": "manufacturers/0x031e.json",
    "models": 13,
-   "bytes": 89170
+   "bytes": 90207
   },
   "0x0320": {
    "name": "China Security & Fire IOT Sensing CO., Ltd.",
    "file": "manufacturers/0x0320.json",
    "models": 2,
-   "bytes": 292
+   "bytes": 553
   },
   "0x0329": {
    "name": "COMAP",
    "file": "manufacturers/0x0329.json",
    "models": 1,
-   "bytes": 661
+   "bytes": 793
   },
   "0x032b": {
    "name": "Anchor Tech",
    "file": "manufacturers/0x032b.json",
    "models": 1,
-   "bytes": 265
+   "bytes": 398
   },
   "0x032c": {
    "name": "Shenzhen Saykey Technology Co., Ltd.",
    "file": "manufacturers/0x032c.json",
    "models": 4,
-   "bytes": 1050
+   "bytes": 1505
   },
   "0x032d": {
    "name": "Benetek",
    "file": "manufacturers/0x032d.json",
    "models": 1,
-   "bytes": 123
+   "bytes": 259
   },
   "0x032e": {
    "name": "DEFARO",
@@ -1663,37 +1663,37 @@
    "name": "Sunricher",
    "file": "manufacturers/0x0330.json",
    "models": 38,
-   "bytes": 36556
+   "bytes": 39201
   },
   "0x0331": {
    "name": "Winka Electronic Co., Ltd.",
    "file": "manufacturers/0x0331.json",
    "models": 1,
-   "bytes": 151
+   "bytes": 316
   },
   "0x0333": {
    "name": "Toshiba Visual Solution",
    "file": "manufacturers/0x0333.json",
    "models": 1,
-   "bytes": 149
+   "bytes": 278
   },
   "0x0337": {
    "name": "KDDI",
    "file": "manufacturers/0x0337.json",
    "models": 4,
-   "bytes": 401
+   "bytes": 918
   },
   "0x0338": {
    "name": "International Integrated Systems, Inc. (IISI)",
    "file": "manufacturers/0x0338.json",
    "models": 1,
-   "bytes": 173
+   "bytes": 269
   },
   "0x033f": {
    "name": "August Home",
    "file": "manufacturers/0x033f.json",
    "models": 1,
-   "bytes": 213
+   "bytes": 370
   },
   "0x0344": {
    "name": "HELTUN",
@@ -1705,121 +1705,121 @@
    "name": "Swidget Corp",
    "file": "manufacturers/0x0345.json",
    "models": 5,
-   "bytes": 49344
+   "bytes": 49516
   },
   "0x0346": {
    "name": "Ring",
    "file": "manufacturers/0x0346.json",
    "models": 16,
-   "bytes": 16904
+   "bytes": 18751
   },
   "0x0348": {
    "name": "KUNDO xT GmbH",
    "file": "manufacturers/0x0348.json",
    "models": 1,
-   "bytes": 151
+   "bytes": 280
   },
   "0x0349": {
    "name": "Codeatelier GmbH",
    "file": "manufacturers/0x0349.json",
    "models": 2,
-   "bytes": 261
+   "bytes": 528
   },
   "0x034b": {
    "name": "Glamo Inc.",
    "file": "manufacturers/0x034b.json",
    "models": 1,
-   "bytes": 143
+   "bytes": 277
   },
   "0x034c": {
    "name": "KOCOM",
    "file": "manufacturers/0x034c.json",
    "models": 2,
-   "bytes": 233
+   "bytes": 489
   },
   "0x034e": {
    "name": "TEM AG",
    "file": "manufacturers/0x034e.json",
    "models": 3,
-   "bytes": 423
+   "bytes": 873
   },
   "0x034f": {
    "name": "TONG LUNG METAL INDUSTRY CO., Ltd.",
    "file": "manufacturers/0x034f.json",
    "models": 1,
-   "bytes": 180
+   "bytes": 325
   },
   "0x0353": {
    "name": "Alula",
    "file": "manufacturers/0x0353.json",
    "models": 1,
-   "bytes": 168
+   "bytes": 329
   },
   "0x0357": {
    "name": "LG U+",
    "file": "manufacturers/0x0357.json",
    "models": 3,
-   "bytes": 1489
+   "bytes": 1900
   },
   "0x0358": {
    "name": "Star Automation",
    "file": "manufacturers/0x0358.json",
    "models": 1,
-   "bytes": 150
+   "bytes": 305
   },
   "0x0361": {
    "name": "NHN Entertainment",
    "file": "manufacturers/0x0361.json",
    "models": 1,
-   "bytes": 146
+   "bytes": 282
   },
   "0x0363": {
    "name": "Nanjing IoTx Intelligent Technology Co., Ltd.",
    "file": "manufacturers/0x0363.json",
    "models": 1,
-   "bytes": 727
+   "bytes": 858
   },
   "0x0364": {
    "name": "Axis Communications Ab",
    "file": "manufacturers/0x0364.json",
    "models": 5,
-   "bytes": 970
+   "bytes": 1719
   },
   "0x0366": {
    "name": "PHILIA TECHNOLOGY Co., Ltd.",
    "file": "manufacturers/0x0366.json",
    "models": 1,
-   "bytes": 161
+   "bytes": 282
   },
   "0x0367": {
    "name": "Viewqwest Vesta",
    "file": "manufacturers/0x0367.json",
    "models": 1,
-   "bytes": 146
+   "bytes": 275
   },
   "0x0369": {
    "name": "2KLIC",
    "file": "manufacturers/0x0369.json",
    "models": 2,
-   "bytes": 229
+   "bytes": 545
   },
   "0x036f": {
    "name": "Evolvere SpA",
    "file": "manufacturers/0x036f.json",
    "models": 1,
-   "bytes": 142
+   "bytes": 289
   },
   "0x0370": {
    "name": "Raylios",
    "file": "manufacturers/0x0370.json",
    "models": 3,
-   "bytes": 433
+   "bytes": 855
   },
   "0x0371": {
    "name": "Aeotec Ltd.",
    "file": "manufacturers/0x0371.json",
    "models": 39,
-   "bytes": 206535
+   "bytes": 210591
   },
   "0x0373": {
    "name": "ID Lock AS",
@@ -1831,103 +1831,103 @@
    "name": "Hyundai Telecom",
    "file": "manufacturers/0x0374.json",
    "models": 5,
-   "bytes": 668
+   "bytes": 1404
   },
   "0x0377": {
    "name": "HORNBACH Baumarkt AG",
    "file": "manufacturers/0x0377.json",
    "models": 1,
-   "bytes": 163
+   "bytes": 309
   },
   "0x037b": {
    "name": "Guardtec Inc.",
    "file": "manufacturers/0x037b.json",
    "models": 5,
-   "bytes": 1123
+   "bytes": 1869
   },
   "0x037c": {
    "name": "Eco Life Engineering Co., Ltd.",
    "file": "manufacturers/0x037c.json",
    "models": 2,
-   "bytes": 1799
+   "bytes": 2073
   },
   "0x0384": {
    "name": "AiBase Smart Technology",
    "file": "manufacturers/0x0384.json",
    "models": 4,
-   "bytes": 4749
+   "bytes": 5428
   },
   "0x038e": {
    "name": "NYSEARCH",
    "file": "manufacturers/0x038e.json",
    "models": 1,
-   "bytes": 179
+   "bytes": 332
   },
   "0x0390": {
    "name": "Alloy",
    "file": "manufacturers/0x0390.json",
    "models": 1,
-   "bytes": 136
+   "bytes": 282
   },
   "0x0392": {
    "name": "Animus Home AB",
    "file": "manufacturers/0x0392.json",
    "models": 1,
-   "bytes": 141
+   "bytes": 297
   },
   "0x0398": {
    "name": "Calix",
    "file": "manufacturers/0x0398.json",
    "models": 1,
-   "bytes": 136
+   "bytes": 294
   },
   "0x0399": {
    "name": "Hubitat",
    "file": "manufacturers/0x0399.json",
    "models": 1,
-   "bytes": 138
+   "bytes": 291
   },
   "0x039a": {
    "name": "Inteset",
    "file": "manufacturers/0x039a.json",
    "models": 3,
-   "bytes": 4477
+   "bytes": 4597
   },
   "0x039b": {
    "name": "Reply S.p.A.",
    "file": "manufacturers/0x039b.json",
    "models": 1,
-   "bytes": 141
+   "bytes": 274
   },
   "0x0400": {
    "name": "Abode",
    "file": "manufacturers/0x0400.json",
    "models": 1,
-   "bytes": 123
+   "bytes": 260
   },
   "0x0402": {
    "name": "Sony Mobile Communications Inc.",
    "file": "manufacturers/0x0402.json",
    "models": 2,
-   "bytes": 278
+   "bytes": 562
   },
   "0x0403": {
    "name": "ABUS Security-Center GmbH & Co. KG",
    "file": "manufacturers/0x0403.json",
    "models": 11,
-   "bytes": 5529
+   "bytes": 6213
   },
   "0x0407": {
    "name": "Hangzhou Lifesmart Technology Co., Ltd.",
    "file": "manufacturers/0x0407.json",
    "models": 1,
-   "bytes": 198
+   "bytes": 337
   },
   "0x0408": {
    "name": "Gerber Technology",
    "file": "manufacturers/0x0408.json",
    "models": 1,
-   "bytes": 155
+   "bytes": 288
   },
   "0x0409": {
    "name": "ABUS",
@@ -1939,97 +1939,97 @@
    "name": "Arlo Technologies, Inc.",
    "file": "manufacturers/0x040b.json",
    "models": 1,
-   "bytes": 179
+   "bytes": 319
   },
   "0x040d": {
    "name": "Delaney Hardware",
    "file": "manufacturers/0x040d.json",
    "models": 2,
-   "bytes": 245
+   "bytes": 568
   },
   "0x040f": {
    "name": "RATOC Systems Inc.",
    "file": "manufacturers/0x040f.json",
    "models": 1,
-   "bytes": 163
+   "bytes": 301
   },
   "0x0412": {
    "name": "Nihon Lock Service Co., Ltd.",
    "file": "manufacturers/0x0412.json",
    "models": 1,
-   "bytes": 165
+   "bytes": 286
   },
   "0x0413": {
    "name": "REHAU AG + Co",
    "file": "manufacturers/0x0413.json",
    "models": 1,
-   "bytes": 5653
+   "bytes": 5785
   },
   "0x0415": {
    "name": "Dwelo Inc.",
    "file": "manufacturers/0x0415.json",
    "models": 1,
-   "bytes": 194
+   "bytes": 348
   },
   "0x0418": {
    "name": "UNION COMMUNITY Co., Ltd.",
    "file": "manufacturers/0x0418.json",
    "models": 1,
-   "bytes": 158
+   "bytes": 300
   },
   "0x041a": {
    "name": "Keemple",
    "file": "manufacturers/0x041a.json",
    "models": 3,
-   "bytes": 2192
+   "bytes": 2451
   },
   "0x041b": {
    "name": "Resideo",
    "file": "manufacturers/0x041b.json",
    "models": 10,
-   "bytes": 11206
+   "bytes": 11588
   },
   "0x041c": {
    "name": "Kjell & Co Elektronik",
    "file": "manufacturers/0x041c.json",
    "models": 4,
-   "bytes": 457
+   "bytes": 1009
   },
   "0x041e": {
    "name": "Enplug",
    "file": "manufacturers/0x041e.json",
    "models": 1,
-   "bytes": 142
+   "bytes": 277
   },
   "0x0426": {
    "name": "JR Automation Technology",
    "file": "manufacturers/0x0426.json",
    "models": 1,
-   "bytes": 157
+   "bytes": 297
   },
   "0x0427": {
    "name": "ATSUMI Electric Co., Ltd.",
    "file": "manufacturers/0x0427.json",
    "models": 2,
-   "bytes": 826
+   "bytes": 1093
   },
   "0x042a": {
    "name": "Great Connection System Pte. Ltd.",
    "file": "manufacturers/0x042a.json",
    "models": 1,
-   "bytes": 182
+   "bytes": 311
   },
   "0x042c": {
    "name": "Walmart, Inc.",
    "file": "manufacturers/0x042c.json",
    "models": 1,
-   "bytes": 147
+   "bytes": 285
   },
   "0x042f": {
    "name": "IOTAS",
    "file": "manufacturers/0x042f.json",
    "models": 1,
-   "bytes": 133
+   "bytes": 272
   },
   "0x0431": {
    "name": "EcoDim",
@@ -2041,7 +2041,7 @@
    "name": "Gigaset",
    "file": "manufacturers/0x0432.json",
    "models": 1,
-   "bytes": 144
+   "bytes": 289
   },
   "0x0433": {
    "name": "Q-light",
@@ -2053,13 +2053,13 @@
    "name": "Lumi",
    "file": "manufacturers/0x0436.json",
    "models": 1,
-   "bytes": 147
+   "bytes": 280
   },
   "0x0438": {
    "name": "Namron",
    "file": "manufacturers/0x0438.json",
    "models": 14,
-   "bytes": 20485
+   "bytes": 21387
   },
   "0x043d": {
    "name": "Lockly",
@@ -2071,19 +2071,19 @@
    "name": "NICE Spa",
    "file": "manufacturers/0x0441.json",
    "models": 1,
-   "bytes": 5037
+   "bytes": 5161
   },
   "0x0445": {
    "name": "URC Automation",
    "file": "manufacturers/0x0445.json",
    "models": 1,
-   "bytes": 147
+   "bytes": 300
   },
   "0x0447": {
    "name": "Schneider Electric",
    "file": "manufacturers/0x0447.json",
    "models": 9,
-   "bytes": 3882
+   "bytes": 5447
   },
   "0x044a": {
    "name": "Boundary",
@@ -2095,13 +2095,13 @@
    "name": "Dongguan Will Power",
    "file": "manufacturers/0x044b.json",
    "models": 1,
-   "bytes": 165
+   "bytes": 289
   },
   "0x044c": {
    "name": "SmartDHOME",
    "file": "manufacturers/0x044c.json",
    "models": 3,
-   "bytes": 4617
+   "bytes": 4744
   },
   "0x044e": {
    "name": "Airzone",
@@ -2113,43 +2113,43 @@
    "name": "GE",
    "file": "manufacturers/0x044f.json",
    "models": 1,
-   "bytes": 131
+   "bytes": 261
   },
   "0x0450": {
    "name": "Rent Café",
    "file": "manufacturers/0x0450.json",
    "models": 1,
-   "bytes": 138
+   "bytes": 270
   },
   "0x0452": {
    "name": "Ultraloq",
    "file": "manufacturers/0x0452.json",
    "models": 1,
-   "bytes": 163
+   "bytes": 366
   },
   "0x0454": {
    "name": "Sengled",
    "file": "manufacturers/0x0454.json",
    "models": 1,
-   "bytes": 152
+   "bytes": 314
   },
   "0x0455": {
    "name": "Cherubini S.p.A.",
    "file": "manufacturers/0x0455.json",
    "models": 1,
-   "bytes": 2382
+   "bytes": 2468
   },
   "0x0456": {
    "name": "Homee",
    "file": "manufacturers/0x0456.json",
    "models": 1,
-   "bytes": 140
+   "bytes": 275
   },
   "0x0458": {
    "name": "iDevices",
    "file": "manufacturers/0x0458.json",
    "models": 1,
-   "bytes": 986
+   "bytes": 1121
   },
   "0x045a": {
    "name": "ZVIDAR",
@@ -2161,19 +2161,19 @@
    "name": "Shelly Europe Ltd.",
    "file": "manufacturers/0x0460.json",
    "models": 24,
-   "bytes": 58894
+   "bytes": 60596
   },
   "0x0463": {
    "name": "Fortune Brands",
    "file": "manufacturers/0x0463.json",
    "models": 1,
-   "bytes": 1658
+   "bytes": 1823
   },
   "0x0464": {
    "name": "Versa Wireless Inc.",
    "file": "manufacturers/0x0464.json",
    "models": 1,
-   "bytes": 2978
+   "bytes": 3068
   },
   "0x0466": {
    "name": "Nabu Casa",
@@ -2191,7 +2191,7 @@
    "name": "NOVON",
    "file": "manufacturers/0x046d.json",
    "models": 5,
-   "bytes": 5837
+   "bytes": 6349
   },
   "0x4118": {
    "name": "TKB Home",
@@ -2203,7 +2203,7 @@
    "name": "Remotec",
    "file": "manufacturers/0x5254.json",
    "models": 22,
-   "bytes": 11962
+   "bytes": 12541
   }
  }
 }

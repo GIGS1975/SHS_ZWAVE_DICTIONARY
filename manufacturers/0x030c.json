@@ -1,1 +1,1 @@
-{"mfr":"0x030c","name":"Verizon","devices":[{"label":"FIOS-G1100-V1","desc":"Fios Quantum Gateway","match":[{"t":"0x0001","i":"0xa101"}],"params":[]}]}
+{"mfr":"0x030c","name":"Verizon","devices":[{"label":"FIOS-G1100-V1","desc":"Fios Quantum Gateway","match":[{"t":"0x0001","i":"0xa101"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2826/Coho%20Quick%20Start%20Guide.pdf"}]}

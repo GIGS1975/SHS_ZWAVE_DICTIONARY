@@ -1,1 +1,1 @@
-{"mfr":"0x0361","name":"NHN Entertainment","devices":[{"label":"V3 / NE350","desc":"TOASTCAM","match":[{"t":"0x0003","i":"0x0008"}],"params":[]}]}
+{"mfr":"0x0361","name":"NHN Entertainment","devices":[{"label":"V3 / NE350","desc":"TOASTCAM","match":[{"t":"0x0003","i":"0x0008"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2788/ToastCAM_Z-Wave_Guide.pdf"}]}

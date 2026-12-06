@@ -1,1 +1,1 @@
-{"mfr":"0x0227","name":"NEVOTON","devices":[{"label":"DCM-5.1.1-Z","desc":"Data Collecting Module NEVOTON","match":[{"t":"0x0100","i":"0x0100"}],"params":[]}]}
+{"mfr":"0x0227","name":"NEVOTON","devices":[{"label":"DCM-5.1.1-Z","desc":"Data Collecting Module NEVOTON","match":[{"t":"0x0100","i":"0x0100"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1732/NEVOTON%20DCM-511-Z%20eng%2022-04-2016.pdf"}]}

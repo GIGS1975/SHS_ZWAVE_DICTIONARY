@@ -1,1 +1,1 @@
-{"mfr":"0x0295","name":"fifthplay nv","devices":[{"label":"98-002","desc":"Home Area Manager","match":[{"t":"0x0500","i":"0x0501"}],"params":[]}]}
+{"mfr":"0x0295","name":"fifthplay nv","devices":[{"label":"98-002","desc":"Home Area Manager","match":[{"t":"0x0500","i":"0x0501"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2190/fifthplay-zwave-controller-manual-20170209.pdf"}]}

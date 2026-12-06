@@ -1,1 +1,1 @@
-{"mfr":"0x0358","name":"Star Automation","devices":[{"label":"LSHAC-Z5B3K4-100","desc":"LodeStar","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0358","name":"Star Automation","devices":[{"label":"LSHAC-Z5B3K4-100","desc":"LodeStar","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3175/Technician%20Application%20Documentation.pdf"}]}

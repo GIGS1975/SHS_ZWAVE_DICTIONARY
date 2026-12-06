@@ -1,1 +1,1 @@
-{"mfr":"0x0367","name":"Viewqwest Vesta","devices":[{"label":"SVHSZWB1","desc":"Vesta Shield","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0367","name":"Viewqwest Vesta","devices":[{"label":"SVHSZWB1","desc":"Vesta Shield","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4312/VESTA_USER_GUIDE_v0.7.pdf"}]}

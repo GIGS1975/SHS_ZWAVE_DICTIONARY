@@ -1,1 +1,1 @@
-{"mfr":"0x0257","name":"PARATECH","devices":[{"label":"FCP-01","desc":"FESCO H2","match":[{"t":"0x004d","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0257","name":"PARATECH","devices":[{"label":"FCP-01","desc":"FESCO H2","match":[{"t":"0x004d","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1689/FCP01%20user%20manual1600304.docx"}]}

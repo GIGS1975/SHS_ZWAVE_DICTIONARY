@@ -41,6 +41,9 @@ Parameter keys: `n` number, `m` bit mask (partial parameter), `l` label, `ds` de
 parameter number can appear more than once with different `fv` ranges when its definition changes
 between firmware versions.
 
+Model key `man` (optional): the link to the maker's manual, when the Z-Wave JS database names one
+(`metadata.manual`); about half of the models have one. Never a guessed link.
+
 Device matching: manufacturer id (file) + product type `t` + product id `i`
 (from the HC3 `productInfo`), optionally limited to a firmware range `fw`.
 

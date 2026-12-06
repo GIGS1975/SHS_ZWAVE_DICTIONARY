@@ -1,1 +1,1 @@
-{"mfr":"0x0407","name":"Hangzhou Lifesmart Technology Co., Ltd.","devices":[{"label":"LS090WH","desc":"Smart Station","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"}],"params":[]}]}
+{"mfr":"0x0407","name":"Hangzhou Lifesmart Technology Co., Ltd.","devices":[{"label":"LS090WH","desc":"Smart Station","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3644/Smart%20Station%20User%20Manual.pdf"}]}

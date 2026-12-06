@@ -1,1 +1,1 @@
-{"mfr":"0x0415","name":"Dwelo Inc.","devices":[{"label":"DGW101","desc":"Dwelo Hub 3","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"},{"t":"0x0001","i":"0x0003"}],"params":[]}]}
+{"mfr":"0x0415","name":"Dwelo Inc.","devices":[{"label":"DGW101","desc":"Dwelo Hub 3","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"},{"t":"0x0001","i":"0x0003"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3940/Dwelo%20Controller%20Installer%20Manual%20Hub3.pdf"}]}

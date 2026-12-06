@@ -1,1 +1,1 @@
-{"mfr":"0x0392","name":"Animus Home AB","devices":[{"label":"AHG1","desc":"Animus Heart","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0392","name":"Animus Home AB","devices":[{"label":"AHG1","desc":"Animus Heart","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2998/UserGuide_%20and%20Z-Wave%20documentation.pdf"}]}

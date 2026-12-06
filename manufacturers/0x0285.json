@@ -1,1 +1,1 @@
-{"mfr":"0x0285","name":"CONNECTION TECHNOLOGY SYSTEMS","devices":[{"label":"ICPE","desc":"iCPE","match":[{"t":"0x0201","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0285","name":"CONNECTION TECHNOLOGY SYSTEMS","devices":[{"label":"ICPE","desc":"iCPE","match":[{"t":"0x0201","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2545/CTS_iCPE_%20NMS_V0.90_20170413.pdf"}]}

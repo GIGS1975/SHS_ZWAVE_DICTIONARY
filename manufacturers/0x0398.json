@@ -1,1 +1,1 @@
-{"mfr":"0x0398","name":"Calix","devices":[{"label":"GS2026E","desc":"GigaSPIRE MAX","match":[{"t":"0x4753","i":"0x07ea"}],"params":[]}]}
+{"mfr":"0x0398","name":"Calix","devices":[{"label":"GS2026E","desc":"GigaSPIRE MAX","match":[{"t":"0x4753","i":"0x07ea"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3057/GigaSPIRE%20IoT%20Installation%20Guide%20v4.pdf"}]}

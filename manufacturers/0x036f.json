@@ -1,1 +1,1 @@
-{"mfr":"0x036f","name":"Evolvere SpA","devices":[{"label":"SENTINEL 2.0","desc":"Eugenio","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x036f","name":"Evolvere SpA","devices":[{"label":"SENTINEL 2.0","desc":"Eugenio","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3226/EUGENIO%20manuale%20inglese_v4.2.pdf"}]}

@@ -1,1 +1,1 @@
-{"mfr":"0x040b","name":"Arlo Technologies, Inc.","devices":[{"label":"PGZNG1-2ADNAS","desc":"Home Automation and Control Unit","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x040b","name":"Arlo Technologies, Inc.","devices":[{"label":"PGZNG1-2ADNAS","desc":"Home Automation and Control Unit","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3665/Z-Wave%20Plus%20Guide%2009-23-19.pdf"}]}

@@ -1,1 +1,1 @@
-{"mfr":"0x011b","name":"Connected Object","devices":[{"label":"EEDOMUS+","desc":"eedomus","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x011b","name":"Connected Object","devices":[{"label":"EEDOMUS+","desc":"eedomus","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3582/eedomus_guide_en.pdf"}]}

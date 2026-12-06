@@ -1,1 +1,1 @@
-{"mfr":"0x0366","name":"PHILIA TECHNOLOGY Co., Ltd.","devices":[{"label":"PDS-100","desc":"Philia Door Lock","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0366","name":"PHILIA TECHNOLOGY Co., Ltd.","devices":[{"label":"PDS-100","desc":"Philia Door Lock","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2974/Manual.pdf"}]}

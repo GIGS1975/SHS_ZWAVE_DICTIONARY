@@ -1,1 +1,1 @@
-{"mfr":"0x0377","name":"HORNBACH Baumarkt AG","devices":[{"label":"WSR 1706 V 1.0","desc":"Smart Home Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0377","name":"HORNBACH Baumarkt AG","devices":[{"label":"WSR 1706 V 1.0","desc":"Smart Home Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2786/Hornbach%20User%20Manual%20v2.6.pdf"}]}

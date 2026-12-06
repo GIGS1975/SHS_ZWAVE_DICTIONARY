@@ -1,1 +1,1 @@
-{"mfr":"0x0280","name":"Chuango Security Technology Corporation","devices":[{"label":"K2","desc":"Smanos Smart Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0280","name":"Chuango Security Technology Corporation","devices":[{"label":"K2","desc":"Smanos Smart Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2986/smanos%20k2%20smart%20hub%20user%20manual%20new.pdf"}]}

@@ -95,7 +95,11 @@ function breakpoints(file, seen = new Set()) {
     });
     const mk = e0.manufacturerId.toLowerCase();
     if (!mans.has(mk)) mans.set(mk, { mfr: mk, name: d0.manufacturer, devices: [] });
-    mans.get(mk).devices.push({ label: d0.label, desc: d0.description, match, params: P });
+    const dev = { label: d0.label, desc: d0.description, match, params: P };
+    // the maker's manual, when the database names one (a link only, never a guess)
+    const manual = d0.metadata && d0.metadata.manual;
+    if (typeof manual === 'string' && /^https?:\/\//i.test(manual.trim())) dev.man = manual.trim();
+    mans.get(mk).devices.push(dev);
     models++;
   }
   fs.mkdirSync(path.join(OUT, 'manufacturers'), { recursive: true });

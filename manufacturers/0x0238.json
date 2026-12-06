@@ -1,1 +1,1 @@
-{"mfr":"0x0238","name":"Milanity, Inc.","devices":[{"label":"NLMN11","desc":"Milan Infoway","match":[{"t":"0x0003","i":"0x0004"}],"params":[]}]}
+{"mfr":"0x0238","name":"Milanity, Inc.","devices":[{"label":"NLMN11","desc":"Milan Infoway","match":[{"t":"0x0003","i":"0x0004"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1669/Milan%20Infoway%20Product%20Manual.pdf"}]}

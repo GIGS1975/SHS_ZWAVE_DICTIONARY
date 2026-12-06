@@ -1,1 +1,1 @@
-{"mfr":"0x027b","name":"White Rabbit","devices":[{"label":"SH-ZW+CBB+UT","desc":"White Rabbit Smart Hub","match":[{"t":"0x0001","i":"0x0003"}],"params":[]}]}
+{"mfr":"0x027b","name":"White Rabbit","devices":[{"label":"SH-ZW+CBB+UT","desc":"White Rabbit Smart Hub","match":[{"t":"0x0001","i":"0x0003"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2509/white%20rabbit%20automation%20system%20user%20guide%20(1).pdf"}]}

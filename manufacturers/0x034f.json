@@ -1,1 +1,1 @@
-{"mfr":"0x034f","name":"TONG LUNG METAL INDUSTRY CO., Ltd.","devices":[{"label":"PL2S0S10-ZW","desc":"Electronic Deadbolt Lock","match":[{"t":"0x0003","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x034f","name":"TONG LUNG METAL INDUSTRY CO., Ltd.","devices":[{"label":"PL2S0S10-ZW","desc":"Electronic Deadbolt Lock","match":[{"t":"0x0003","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2896/PL2S%20Z-wave%20User%20Guide-2.pdf"}]}

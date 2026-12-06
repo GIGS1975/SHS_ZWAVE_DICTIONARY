@@ -1,1 +1,1 @@
-{"mfr":"0x0239","name":"Stelpro","devices":[{"label":"STZW402+","desc":"4000W Thermostat","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0239","name":"Stelpro","devices":[{"label":"STZW402+","desc":"4000W Thermostat","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1603/INS_STZW402_1215_EN.pdf"}]}

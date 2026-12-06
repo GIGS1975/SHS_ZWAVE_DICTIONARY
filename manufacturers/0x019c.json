@@ -1,1 +1,1 @@
-{"mfr":"0x019c","name":"Amdocs","devices":[{"label":"PM-360","desc":"PowerMaster-360","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x019c","name":"Amdocs","devices":[{"label":"PM-360","desc":"PowerMaster-360","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1757/Amdocs%20Connected%20Home%20-%20User%20Guide%20Release%2010.1.pdf"}]}

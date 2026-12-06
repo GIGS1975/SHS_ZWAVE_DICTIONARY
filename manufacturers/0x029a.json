@@ -1,1 +1,1 @@
-{"mfr":"0x029a","name":"Scout Alarm","devices":[{"label":"SCHUB02","desc":"Scout Hub 1S","match":[{"t":"0x4882","i":"0x3032"}],"params":[]}]}
+{"mfr":"0x029a","name":"Scout Alarm","devices":[{"label":"SCHUB02","desc":"Scout Hub 1S","match":[{"t":"0x4882","i":"0x3032"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2467/Installation%20Guide%20Refresh%20ZwaveUpdatedRev3.pdf"}]}

@@ -1,1 +1,1 @@
-{"mfr":"0x0277","name":"Pixela Corporation","devices":[{"label":"PIX-GW100Z","desc":"Sensor Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0277","name":"Pixela Corporation","devices":[{"label":"PIX-GW100Z","desc":"Sensor Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1759/Pixela%20manual.pdf"}]}

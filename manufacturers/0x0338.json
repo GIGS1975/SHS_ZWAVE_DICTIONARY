@@ -1,1 +1,1 @@
-{"mfr":"0x0338","name":"International Integrated Systems, Inc. (IISI)","devices":[{"label":"GR-105N","desc":"Auto Valve","match":[{"t":"0x0004","i":"0x0002"}],"params":[]}]}
+{"mfr":"0x0338","name":"International Integrated Systems, Inc. (IISI)","devices":[{"label":"GR-105N","desc":"Auto Valve","match":[{"t":"0x0004","i":"0x0002"}],"params":[],"man":"https://github.com/user-attachments/files/29307109/Vanne.Quart.De.Tour.GR-SMARTHOME.pdf"}]}

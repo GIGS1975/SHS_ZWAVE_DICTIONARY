@@ -1,1 +1,1 @@
-{"mfr":"0x0353","name":"Alula","devices":[{"label":"RE6100","desc":"Connect+ Security Panel with Z-Wave Controller","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0353","name":"Alula","devices":[{"label":"RE6100","desc":"Connect+ Security Panel with Z-Wave Controller","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3307/RE6100P%20Installation%20Manual%20Z-Wave%20(1).pdf"}]}

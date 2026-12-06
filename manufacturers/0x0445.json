@@ -1,1 +1,1 @@
-{"mfr":"0x0445","name":"URC Automation","devices":[{"label":"TRF-ZW10","desc":"Z-Wave Gateway","match":[{"t":"0x0020","i":"0x0001"}],"params":[]}]}
+{"mfr":"0x0445","name":"URC Automation","devices":[{"label":"TRF-ZW10","desc":"Z-Wave Gateway","match":[{"t":"0x0020","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4287/URC_Total_Control_TRF-ZW10_OM_rev1.6_08132021.pdf"}]}

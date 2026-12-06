@@ -1,1 +1,1 @@
-{"mfr":"0x0456","name":"Homee","devices":[{"label":"HOMEE-005","desc":"700 Series Cube","match":[{"t":"0x0013","i":"0x3800"}],"params":[]}]}
+{"mfr":"0x0456","name":"Homee","devices":[{"label":"HOMEE-005","desc":"700 Series Cube","match":[{"t":"0x0013","i":"0x3800"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4271/homee_zwave_pdf-komprimiert.pdf"}]}

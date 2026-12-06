@@ -1,1 +1,1 @@
-{"mfr":"0x029c","name":"SoftAtHome","devices":[{"label":"O2","desc":"O2 Smart Box 2","match":[{"t":"0x0001","i":"0x0002"}],"params":[]}]}
+{"mfr":"0x029c","name":"SoftAtHome","devices":[{"label":"O2","desc":"O2 Smart Box 2","match":[{"t":"0x0001","i":"0x0002"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4476/sb2_manual%20(1).pdf"}]}
