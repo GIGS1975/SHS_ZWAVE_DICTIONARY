@@ -1,6 +1,6 @@
 {
- "source": "Z-Wave JS firmware update definitions (github.com/zwave-js/firmware-updates 8208228_2026-11-12, MIT licence)",
- "built": "2026-11-29",
+ "source": "Z-Wave JS firmware update definitions (github.com/zwave-js/firmware-updates 7b1dd62_2026-12-07, MIT licence)",
+ "built": "2026-12-07",
  "format": 1,
  "manufacturers": {
   "0x0086": {
@@ -61,7 +61,7 @@
    "brand": "Philio",
    "file": "firmware/0x013c.json",
    "models": 1,
-   "bytes": 431
+   "bytes": 1064
   },
   "0x0154": {
    "brand": "Popp",
@@ -79,7 +79,7 @@
    "brand": "Shelly",
    "file": "firmware/0x0460.json",
    "models": 24,
-   "bytes": 61955
+   "bytes": 65362
   },
   "0x0452": {
    "brand": "Ultraloq",

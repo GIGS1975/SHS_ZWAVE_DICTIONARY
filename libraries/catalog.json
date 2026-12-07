@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-01",
+ "generated": "2026-12-07",
  "note": "Facts only: fingerprints (sha256 of the text with LF line ends and no trailing spaces) and pinned links to Jan Gabrielsson's repositories. No library code is copied here.",
  "settleDays": 14,
  "libraries": [
@@ -12,6 +12,836 @@
    },
    "approved": "668a6731da7fd914a3aefdfa4f3573b78d4982925995e748465d078e36a28952",
    "versions": [
+    {
+     "v": "0.924",
+     "sha": "8056463713c2f14dde7326279e9f45fe5a6de6877b8ea747b2391299e55f982c",
+     "date": "2021-10-31",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "069a2cc8a1bc294f6830abc7b43bc4b0f7180e76",
+     "path": "Libs/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/069a2cc8a1bc294f6830abc7b43bc4b0f7180e76/Libs/fibaroExtra.lua"
+    },
+    {
+     "v": "0.925",
+     "sha": "b2606ef039de0a5e390f5eb112a1ae7c478ed26b5d9087f47d3d28db0df06438",
+     "date": "2021-11-10",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "b643defb5d4e9ca5f07ee5cef3fe79ea3bd00d55",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/b643defb5d4e9ca5f07ee5cef3fe79ea3bd00d55/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.925",
+     "sha": "9b126b59480d22684a747d84930d352f2c32dc9dfd3250d106158f50607dad14",
+     "date": "2021-11-12",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "28b3913fcf513bf22672d2896b587daa86141347",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/28b3913fcf513bf22672d2896b587daa86141347/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "66ec2b0c5f985cc9f8f7e5ffd93328cc16923b008d4317c6ad81f13c51afecc7",
+     "date": "2021-11-15",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "c0a8e577b8c82a7fb86b70444b491117251428d4",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/c0a8e577b8c82a7fb86b70444b491117251428d4/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "331f1e886e318dd9ee77fbc644cb40f29fd5bd2e75823b0da2a8fdf8ed446aac",
+     "date": "2021-11-15",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "70b607ca7211b0cf1295f5a4fe3d04463546a215",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/70b607ca7211b0cf1295f5a4fe3d04463546a215/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "3a5c9821d3aea655a5c39959e4cef3e4e24d26aa658555726e6eea08197abcc7",
+     "date": "2021-11-17",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "59ceeda2cf5dd74c2f38d40082442bc7f6718eed",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/59ceeda2cf5dd74c2f38d40082442bc7f6718eed/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "d9060027f5992e0e372a2df3f88d3f8b4f797d830a11276ebacc1e226f4eec4f",
+     "date": "2021-11-17",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "ca8bcdaa250ada02198e433c78b099999f8e4086",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/ca8bcdaa250ada02198e433c78b099999f8e4086/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "b65ada204bef54c0262318e8591fe74789e0b2ee78ba1a45cc980f6a225a2d64",
+     "date": "2021-11-19",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "c13c07cb540437f56b0b8d723aa8e469eaf897ff",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/c13c07cb540437f56b0b8d723aa8e469eaf897ff/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "63cf2e6d4dcff34dc712af4ecc8468b5436c4a04969938423a22a2f559fd14a3",
+     "date": "2021-11-20",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "631f10bcc501a05aa688642621688d802e40e698",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/631f10bcc501a05aa688642621688d802e40e698/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "2455f0d1e3919de9806115dfec377d9f1c90de4fe8e4200167ffef42c0544c57",
+     "date": "2021-11-25",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "e076f31523d0c600e94ca4848bb199e76209df2e",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/e076f31523d0c600e94ca4848bb199e76209df2e/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "ed33460fe2aae135ab2fe032d6126f5a7f981f87cee1d595d1b7713189bfae51",
+     "date": "2021-11-25",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "685d2a13a3af376eced4cd8f2a1bd6970e058c7f",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/685d2a13a3af376eced4cd8f2a1bd6970e058c7f/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "da9cf02265785ba837c47f3a6f977e131640b5976923686033fe270cf2c67fc3",
+     "date": "2021-11-27",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "01a762a61aae05d1b62b0ccd348966444e54d440",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/01a762a61aae05d1b62b0ccd348966444e54d440/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "c395dd32ac36ac4cef270848dfd97a5ba0beeddb2dfcbce842055d22284a292e",
+     "date": "2021-12-02",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "541a4e60654fd6c02dde315566e0d8d3e44ad3b2",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/541a4e60654fd6c02dde315566e0d8d3e44ad3b2/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "f0101e6ee7d3f606094c111de938734e406e4165a3f6b126aa8bc6a63b6bbde1",
+     "date": "2021-12-14",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "90fb38ccac29a35960d9baae4cfad655f279df59",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/90fb38ccac29a35960d9baae4cfad655f279df59/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "b7ce6c6731da0ab7319d662bedd1d7456b65f5a79659ec62430095a4c7eb6675",
+     "date": "2021-12-15",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "e42d25a3812fdd56efa6a70f107c50837e9b478e",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/e42d25a3812fdd56efa6a70f107c50837e9b478e/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.935",
+     "sha": "4f0cd57a357ff6f06b57f571604bcb266141bf6cefe3f5ce2f86befba85ca707",
+     "date": "2021-12-15",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "e2ec86eae4f79105d7f3dff0e550248f7023c674",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/e2ec86eae4f79105d7f3dff0e550248f7023c674/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.935",
+     "sha": "6a64544e40f303e3cbe1be0afb197cb72481b1377786f8a17a4ab3216a1a0646",
+     "date": "2022-01-05",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "137d8d34b23a951f63ead2596997606e640b74b3",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/137d8d34b23a951f63ead2596997606e640b74b3/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "793cb100885086ad0d0b619432df94e19316c4e03de196ce7c7234388fdf39ba",
+     "date": "2022-01-08",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "50cd9322463c670f1e0ee336c3fa2e58c9d49ab4",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/50cd9322463c670f1e0ee336c3fa2e58c9d49ab4/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "31d1318829aa66524126f30f8d6abe2fa3d06a9f3ea9cd3741d99c46e0c2fb95",
+     "date": "2022-01-28",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "0d30fecee7a7be62121bf1f87da37e31759f5e26",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/0d30fecee7a7be62121bf1f87da37e31759f5e26/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.930",
+     "sha": "2f2c524cb5b06e65fc04d21780b2af0e5ff8b005885aa2c2711a5e4ec6c08012",
+     "date": "2022-01-29",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "919a39dc979b3e3bc3d55f60783c4e21463599fe",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/919a39dc979b3e3bc3d55f60783c4e21463599fe/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.931",
+     "sha": "e95e3f174c85eaa9c8946b594826b24476f15ebf8ac43696309c93310fb5b60e",
+     "date": "2022-01-30",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "fe4c3ba1247cd1cbf0fdfc2f6aa01fac7700279a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/fe4c3ba1247cd1cbf0fdfc2f6aa01fac7700279a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.931",
+     "sha": "739891bb8bf07fa3b23fc6832d392e738ad894ab74b02beb88d519f12b060e81",
+     "date": "2022-02-19",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "2526447b14970f71173b4b8d1f217824d29e2827",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/2526447b14970f71173b4b8d1f217824d29e2827/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.932",
+     "sha": "b476fc856d8a2b247873664a825bc872c6e240dfb69552c322564ff4d942c915",
+     "date": "2022-02-20",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "4040fe82a52ba229c094babb18df6b555fb0f652",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/4040fe82a52ba229c094babb18df6b555fb0f652/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.932",
+     "sha": "f32cf0eab7e3f0391416b09e57fe977d414579f806fa02330e4d6f796843b6e3",
+     "date": "2022-02-22",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "92c2a03cee151e63d4aa90ecfdf60f5d2551a309",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/92c2a03cee151e63d4aa90ecfdf60f5d2551a309/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.933",
+     "sha": "6288706a4533fd19779bddf2b239eb9c8ea79d3e7412f58b734e4d9e35ebf44f",
+     "date": "2022-02-23",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "2c954ff64027e93774aa871e3d49c29eb828bf64",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/2c954ff64027e93774aa871e3d49c29eb828bf64/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.933",
+     "sha": "ffbdcf9a65adec7107203599125e2ef4f7fa4a9eceba168d8e0f1bc9bd14fc65",
+     "date": "2022-02-23",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "3a451f83245bbaaaf680c8ca9245dd6b2c0cf57e",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/3a451f83245bbaaaf680c8ca9245dd6b2c0cf57e/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.934",
+     "sha": "e08c53f8c45b8da9976cb47786db39ac2fe7f1461f99471894f69c1a4d6e45aa",
+     "date": "2022-02-23",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "52c041abb2239badd14a6ea0b807041551fae34a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/52c041abb2239badd14a6ea0b807041551fae34a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.935",
+     "sha": "ef76d5f3c6430ac308fe95dc44e278de9c33c58c695bbd5f4439773fd231d73e",
+     "date": "2022-02-24",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "5bfdf5bea96b4adfb4deed83aa68bec65b87bc5e",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/5bfdf5bea96b4adfb4deed83aa68bec65b87bc5e/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.936",
+     "sha": "d4cca7fd8cdfe090ae2ea2ba8eab9e537a2bb4f72d17fe6ebb314cb82e2f0571",
+     "date": "2022-03-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "a7101b042b34f3ac1ef0740815f7c532ae370059",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/a7101b042b34f3ac1ef0740815f7c532ae370059/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.936",
+     "sha": "00277e145d4f70821905a4a679ba66c7e3418e3ddccca1a0d25d37d4f90126ec",
+     "date": "2022-03-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "23152424fd088b50a96cf42777faded281c6fde6",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/23152424fd088b50a96cf42777faded281c6fde6/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.936",
+     "sha": "7a8df4875f80e869097dbfe01e8879b0f8942e41ad2bfa01cf11bc06075bb1f6",
+     "date": "2022-03-22",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "ff0cfed927d990dae1c2bc55c8a3f5b2b9c31749",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/ff0cfed927d990dae1c2bc55c8a3f5b2b9c31749/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.937",
+     "sha": "3e79e3d562424678c935c173092ffde6ce6e108958e5305a9abf4d1e2ef0594f",
+     "date": "2022-03-31",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "355886f16593474e10d27244f55ec75b6535674a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/355886f16593474e10d27244f55ec75b6535674a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.937",
+     "sha": "89c0b2ef1fca82cba4dc325c2caa9c91f592a3dd1f5886e14b7a4d5c3a728ad3",
+     "date": "2022-04-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "69f5e5c31c0643aa428ced792c22d9bb094ed64f",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/69f5e5c31c0643aa428ced792c22d9bb094ed64f/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.938",
+     "sha": "ed03f04e5922f94946177a8e30b16b076af398a3211d2f97ccf5f5ceb6ff9bbc",
+     "date": "2022-04-10",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "47c675294589829f5730f09833a48739e24efc85",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/47c675294589829f5730f09833a48739e24efc85/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.938",
+     "sha": "f556c0182e6464aeba9f62f00fc98f17bb473fa1d916cb9b09154934caab8438",
+     "date": "2022-04-15",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "118cc7584b37294ac82a543a35b934d21e4c51e7",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/118cc7584b37294ac82a543a35b934d21e4c51e7/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.939",
+     "sha": "c4946d7dd544e7d1aedc3b60f2c5a27a3f677e1d824a21569763110cae81d4fe",
+     "date": "2022-05-14",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "1faaea63e13b9b58f094a9e720d80018bb58c27f",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/1faaea63e13b9b58f094a9e720d80018bb58c27f/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.940",
+     "sha": "b58bc4a52aa411b2849c05fd63995cb5fdf56ef56af1fa4935e816cfcc280b52",
+     "date": "2022-05-28",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "2516b6baf600765e2e8b082ac4d575fb34ac1fcc",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/2516b6baf600765e2e8b082ac4d575fb34ac1fcc/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.942",
+     "sha": "e2b719164ee268ff40628eb6bc6404e3c7dae88b06f4e6b4d84ca0fc8290782c",
+     "date": "2022-06-27",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "e20555d97cb02bb71f1595604ba2c3070cebce0a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/e20555d97cb02bb71f1595604ba2c3070cebce0a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.943",
+     "sha": "b05978fd5ebeed6227c4d971be7ac44a3e5cf4a901608da6bd7755f252e6b813",
+     "date": "2022-06-29",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "94a09a62a0670b3f7768c29cbbef97cf22c11bc6",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/94a09a62a0670b3f7768c29cbbef97cf22c11bc6/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.943",
+     "sha": "8dd499cc3d4a5dfdf13acc7b6589eebf8fbeeaa281495a20450f0b55e805179d",
+     "date": "2022-06-29",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "d24ebd370f48a658380be56fa54844a3f405f910",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/d24ebd370f48a658380be56fa54844a3f405f910/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.944",
+     "sha": "9ff0ee266facbb169633f004c85a68be951b0f7dab7a49bdd15db674794d9199",
+     "date": "2022-06-30",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f982816277adbee9f8b97653645394314edee678",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f982816277adbee9f8b97653645394314edee678/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.945",
+     "sha": "c582029ac59b04d09070d3bce055361c3fb36b8c8310166674ebac5e00274113",
+     "date": "2022-07-01",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "4971884b3c0134761c72229982c129804607b998",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/4971884b3c0134761c72229982c129804607b998/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.946",
+     "sha": "249f46c67f50353e26cef46a0e60c31fc5b9a0db365352d0147c4b589853c784",
+     "date": "2022-07-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f42abdd76077e7d3219d105faf96cc6a76ed353c",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f42abdd76077e7d3219d105faf96cc6a76ed353c/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.948",
+     "sha": "de8761ad770b30e991183767cb8d26917e9e284123a8f4739a93ba5df918b369",
+     "date": "2022-07-11",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "4b2dfa7e3cd6eddfb077062e7b72903f90619e57",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/4b2dfa7e3cd6eddfb077062e7b72903f90619e57/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.949",
+     "sha": "3833526e037dd077f61021aaa640bd493a878fb267881cfa3591d56b6a9dc75d",
+     "date": "2022-07-22",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "6701d40ce5c467f823c5dc0a5d11165d796715ab",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/6701d40ce5c467f823c5dc0a5d11165d796715ab/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.949",
+     "sha": "cd44849592c9f1bf313ffc772c0df5def6289ef9a594c4a5d21cfd2b5ae35942",
+     "date": "2022-07-22",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "ffcff81e366a9446f209d1fb818d5590c502c473",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/ffcff81e366a9446f209d1fb818d5590c502c473/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "c827980bb2af3c2a4751b9ec2d7ac28889d832409e96e9f2b8244b5a949f93f9",
+     "date": "2022-07-25",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "9f4977a3fa605e86808313c408572219ee12b5dc",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/9f4977a3fa605e86808313c408572219ee12b5dc/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "db325bc594947c7130e0ffc92f0dfb49dff916ca9b5530b7689390713651cfe0",
+     "date": "2022-08-10",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "c2a779a98498200a3d95f975a224ca12a6dbf23e",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/c2a779a98498200a3d95f975a224ca12a6dbf23e/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "b704f2a9c72eaf5c898293b2d6bee417429dfc23be08ce093e843b79d4d3bf12",
+     "date": "2022-08-12",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "61c9eb3302cef1b9332ddaa12999c73cfbc05ca8",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/61c9eb3302cef1b9332ddaa12999c73cfbc05ca8/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.938",
+     "sha": "b11e2cf18b4e17f893f31a161e9e505a815c366034074807916cdf29f620a4e7",
+     "date": "2022-08-25",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "c7fa31f29f1585e351d604fd2cf78e83df33f547",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/c7fa31f29f1585e351d604fd2cf78e83df33f547/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "2057caa0ca8c0bd9638c14b8e65abe121f5b0ab9e40a7e2bb2d5f79204492180",
+     "date": "2022-08-25",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "4914d7a8e78e7728e400b567550c0de312257ef2",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/4914d7a8e78e7728e400b567550c0de312257ef2/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "0d038b95da46f904ef25496e6271ea01415d7eba82567040282f3f3e97aa0e6b",
+     "date": "2022-09-05",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "a1cb4a7cd1bdf262a96e62a6fafc50219904f014",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/a1cb4a7cd1bdf262a96e62a6fafc50219904f014/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.950",
+     "sha": "e5370f10e5756866bbbb726b1d6172d87f1a1ca54c611c2f473795712fa0d529",
+     "date": "2022-09-06",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "ba37326a64bac7fce7bf4199aea3cf95f6abe08d",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/ba37326a64bac7fce7bf4199aea3cf95f6abe08d/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.951",
+     "sha": "9e4a9a0fbb0478cd24538235064bb5e1f830607979508e131ded8717e98ad30b",
+     "date": "2022-10-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "2c4c49a90d008b6eb63c63d8b491f0dc70fbebe9",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/2c4c49a90d008b6eb63c63d8b491f0dc70fbebe9/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.951",
+     "sha": "d32a20ae2da6fa163723c37d55d9dd05295bb9a658997d100673fb24d33fcf6e",
+     "date": "2022-10-09",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "9d6ffb79df0a1326eb86dfe5b73abf28ea54ac4a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/9d6ffb79df0a1326eb86dfe5b73abf28ea54ac4a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.951",
+     "sha": "ebff8e461522fcb37d65453405363a81b7aa248d20aa1065341312b1ff9e03cb",
+     "date": "2022-11-16",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "3bcd6bb5eb1dfbe53151e7ad975d0ee9b0076011",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/3bcd6bb5eb1dfbe53151e7ad975d0ee9b0076011/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.951",
+     "sha": "7b3ef87cf0e72650449726aec76f8ddc8d85782339a0796ebd5a4a29f21860ba",
+     "date": "2022-11-17",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "b66aa3c54915b308a60092b1bd8ec088d46be5b9",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/b66aa3c54915b308a60092b1bd8ec088d46be5b9/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.951",
+     "sha": "2a1441ab1c3af8d24ae96fde1b5af5c7b4c689ee9c65b08e9c89eb2607466827",
+     "date": "2022-11-19",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f853ffc8a0a844f89509194883abfa8a18eb2c28",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f853ffc8a0a844f89509194883abfa8a18eb2c28/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.952",
+     "sha": "d8074bbe3bca4b81f41a417132142594cdedddb41f9f98ee922c2f110499c471",
+     "date": "2022-11-21",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "39e09bab01091e452af7d0db7df824710e69d681",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/39e09bab01091e452af7d0db7df824710e69d681/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.952",
+     "sha": "4033e88c299d5dba8003817b0e7ef32e260b66eab957ca949b2d678a96f5d529",
+     "date": "2022-11-26",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f7ecccbf7f9f6cae6cc46500c465ac8de237c0f2",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f7ecccbf7f9f6cae6cc46500c465ac8de237c0f2/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.953",
+     "sha": "183bbcc62c8d24d5b9696346936fd83f76de8e6a3ce0b267dc7b652358d475ba",
+     "date": "2022-12-13",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "bd876b416a42347ad5d100aea97743ae600122ba",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/bd876b416a42347ad5d100aea97743ae600122ba/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.954",
+     "sha": "7a69c97f0fdcfd8281cdc78ef57f448d0d4f363772f1d186f42eca300f72845d",
+     "date": "2023-01-05",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "05e822eb90032e369f0b96066174803b6e12a104",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/05e822eb90032e369f0b96066174803b6e12a104/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.955",
+     "sha": "7bd6a5e1a6676a8df6bda00afc3c56df4a45d1ddf83ee5657ba574239f975f62",
+     "date": "2023-02-04",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "63486d482b4c3307b5860e88764ee89bf258ee57",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/63486d482b4c3307b5860e88764ee89bf258ee57/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.956",
+     "sha": "f40d2f7ab286a7bbeb62129fd770b41c31aa70ca96ca9c221bd88676409868c5",
+     "date": "2023-02-12",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "203117968ec73f4556ba5958b67d58ff810a7293",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/203117968ec73f4556ba5958b67d58ff810a7293/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.956",
+     "sha": "0ff0a0da77f179e28ba5b642fa68eee69400737947236610721d19e94afe9786",
+     "date": "2023-03-05",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "030facaeedff1458d0ca7b09c2bca95bdde98ff0",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/030facaeedff1458d0ca7b09c2bca95bdde98ff0/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.957",
+     "sha": "c79d9e0d1e144b7ab240f532f542fb6b1045cddff56dea39d147d516fc7bcbcf",
+     "date": "2023-03-11",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "c5c9bda1e1a05a9b258be4f471c52300fba120eb",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/c5c9bda1e1a05a9b258be4f471c52300fba120eb/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.958",
+     "sha": "793f40f7e5b4f708a829001927b5ad90a3d9401ad5130c1dbf4d1e5f8b4c67df",
+     "date": "2023-03-26",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "e582975212682dc6d52a19b6590f6562af802a17",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/e582975212682dc6d52a19b6590f6562af802a17/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.959",
+     "sha": "42b35765ffabcecde5bd392671e2370f45db4ed23af4d1df0ebd2dfa9e42ea43",
+     "date": "2023-03-30",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "d56336c9e0700d9bcd23f5ded7bcab803eca159c",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/d56336c9e0700d9bcd23f5ded7bcab803eca159c/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.959",
+     "sha": "81975692218e2d598070cbc577991cb6c02916f967fc2496511192bc01f08195",
+     "date": "2023-03-30",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "aa08f32194e6c9dd8ab8cc5dc60baf8e9cfa0f4f",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/aa08f32194e6c9dd8ab8cc5dc60baf8e9cfa0f4f/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.959",
+     "sha": "a088864e2bc0f7da71b6f15431fb97fa3e54a6984015c96682ff9dce4b858a41",
+     "date": "2023-03-30",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "2c88f42af802a9ab88b595feff6cc57921296718",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/2c88f42af802a9ab88b595feff6cc57921296718/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.959",
+     "sha": "a576e8c47118947178e5a5a67fa0e4d63ee34a7abff41dbf376a03a85b422a05",
+     "date": "2023-04-01",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "30747341cb2a93319438e8fadef6308a181e4bc6",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/30747341cb2a93319438e8fadef6308a181e4bc6/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "cea86e62d5236cd5d9005dcebcc8e2001c3fb32c17d1668dd77e8ce3c0457a51",
+     "date": "2023-04-14",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "a454a4cff8e09ab3df91e08e6f4007340ac74b45",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/a454a4cff8e09ab3df91e08e6f4007340ac74b45/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "6f3739f56b1be44294f946882babfd3c844051f95782898aef6bc48fbb2cea49",
+     "date": "2023-06-06",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "63120f455f6f089127dc4e4c670a0439f6d17a2c",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/63120f455f6f089127dc4e4c670a0439f6d17a2c/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "ef1c8331953a77434460743ba46df5a6ff540692fb7d2c5894bd431fb5912d96",
+     "date": "2023-06-06",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "9c4c8ea585ed08a43e6ee36533fbf30119f44481",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/9c4c8ea585ed08a43e6ee36533fbf30119f44481/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "bae8486859bf22786b9edae5b0073950bff6ed1fbb7cde44e29b3f12d5ebc6b3",
+     "date": "2023-06-06",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "613a9549d366d50b0d0292aa783f6fddc59df8dd",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/613a9549d366d50b0d0292aa783f6fddc59df8dd/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "e90b2c7f2fe694213910ddd9722edaa1e979886bd1059c13a5b473d22eb62979",
+     "date": "2023-06-07",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "d299cacbfa95cd7fb6437f354490920356a3c5f5",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/d299cacbfa95cd7fb6437f354490920356a3c5f5/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "132f06f419a74f44169dd1a23ffd3a72d9c8bbe3dff059d5ad192e01a61d6ee0",
+     "date": "2023-06-07",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "255489521b106dde7039ed5ba7aa9b44defad266",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/255489521b106dde7039ed5ba7aa9b44defad266/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "55c9c620b5b8572c1b0c0a98d892f2b57489f83f2151853778d691b3a0a3b03c",
+     "date": "2023-06-27",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "13286f39dc9a3cb59ca4576fecf3f9abdf27c71a",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/13286f39dc9a3cb59ca4576fecf3f9abdf27c71a/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "f81a64c797ef3038a88f01869e105db46c74903292a76ca640f1640191d8cad1",
+     "date": "2023-06-27",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f9e0521ffc22ab35c3888ca44832d0550406bad9",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f9e0521ffc22ab35c3888ca44832d0550406bad9/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "7534e6d6357f1dab2482adea534fe94d6d0a99c5c0aa8782ec6956d2a776f3d2",
+     "date": "2023-06-28",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "16c5ea64eb0cefb8432b59437efd65d513e4a399",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/16c5ea64eb0cefb8432b59437efd65d513e4a399/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "9479a1a1a041d0bbb103ec13e750e0b4f78f87ffa9dea21936e5d38a8fad0885",
+     "date": "2023-06-28",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "f184f3dc7edd4b55a6737b5bc61e6e53ec620dec",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/f184f3dc7edd4b55a6737b5bc61e6e53ec620dec/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "8f3f7e74d2d7bc69e456cd266beb8ead06b97da6066d3919cc31c80029ad9002",
+     "date": "2023-06-28",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "60df5919121a50d3c27af572ce43c06b43d82976",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/60df5919121a50d3c27af572ce43c06b43d82976/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.960",
+     "sha": "3fefbb630c68bf9a354199071c392384619615270411d1b224707a36048e0975",
+     "date": "2023-06-29",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "8d8c88c7571aa4847a0693a4ece9b83a7ffcbe10",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/8d8c88c7571aa4847a0693a4ece9b83a7ffcbe10/lib/fibaroExtra.lua"
+    },
     {
      "v": "0.960",
      "sha": "40123f4132ccc2d6bd0db31f1de513053e487234684efc5898dd224b60336cc2",
@@ -55,22 +885,82 @@
     {
      "v": "0.960",
      "sha": "0d5b69e356c282f0b90dd317da0159408c9170e9fbd173a46d42392537e08461",
-     "date": "2023-11-17",
-     "repo": "jangabrielsson/fibemu",
-     "commit": "044be1e55a51d07fc999e0d2e6bd776e0994505b",
-     "path": "examples/fibaroExtra.lua",
-     "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/044be1e55a51d07fc999e0d2e6bd776e0994505b/examples/fibaroExtra.lua"
+     "date": "2023-11-01",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "6de8d79dc461f8f1c1db355440a6cf0978b3f37d",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/6de8d79dc461f8f1c1db355440a6cf0978b3f37d/fibaroExtra.lua"
+    },
+    {
+     "v": "0.963",
+     "sha": "5a9d7ffa68f57705bb0789234c2dcbc2e6ee1d431e81bf7fa65fa336de208f70",
+     "date": "2023-11-03",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "b1b3717da41bae1f70200f10406baaa2111a2b44",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/b1b3717da41bae1f70200f10406baaa2111a2b44/fibaroExtra.lua"
+    },
+    {
+     "v": "0.963",
+     "sha": "8a07f66952b574c29e3a6eb8c0aaa42fbd38eaffa977f05802f5e37da9037739",
+     "date": "2023-11-04",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "43941e39601c26b207c9aca84e50d6df518c8d06",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/43941e39601c26b207c9aca84e50d6df518c8d06/fibaroExtra.lua"
+    },
+    {
+     "v": "0.961",
+     "sha": "9f76bc1ee7720562d21b6e40253dfaf2ca4898f54ff42e661f4cf4a08543a9c3",
+     "date": "2023-11-04",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "7d38f4ebb61f41e3fe8c02d35ecb6ecc44846538",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/7d38f4ebb61f41e3fe8c02d35ecb6ecc44846538/lib/fibaroExtra.lua"
     },
     {
      "v": "0.964",
      "sha": "46958654561b7a05b243623ce92eefc0d34e2c8b214fed282caa9f0394ffdbe0",
-     "date": "2024-03-30",
-     "repo": "jangabrielsson/fibemu",
-     "commit": "56764dc543a6575f2a1a899730f532b375b3e0f7",
-     "path": "examples/fibaroExtra.lua",
-     "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/56764dc543a6575f2a1a899730f532b375b3e0f7/examples/fibaroExtra.lua"
+     "date": "2024-01-10",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "cf3b8559dc78870c2c192882b1c5c0b31cdbed5b",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/cf3b8559dc78870c2c192882b1c5c0b31cdbed5b/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "40d6bb44cf386b6c8f40aaf6f61d0891509b24163d762b59a2fae12368570a10",
+     "date": "2024-01-21",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "aaa532ca40df8c7ef9297404cf20fa98c03fc937",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/aaa532ca40df8c7ef9297404cf20fa98c03fc937/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "d48bf33cafd68ab63906bc964e43ee94cc96668276f90cfa5c72676ed7ac27e1",
+     "date": "2024-02-23",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "2021df9d696b9866c351b5790ddf68090e36e89c",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/2021df9d696b9866c351b5790ddf68090e36e89c/fibaroExtra.lua"
+    },
+    {
+     "v": "0.965",
+     "sha": "4d9215bc312c405ba1f82d6ac947e2235e959597f2170466408ddd262d95cf90",
+     "date": "2024-03-31",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "498bd48370f09da794c467b10f81db1230f394ed",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/498bd48370f09da794c467b10f81db1230f394ed/lib/fibaroExtra.lua"
     },
     {
      "v": "0.964",
@@ -85,12 +975,22 @@
     {
      "v": "0.966",
      "sha": "a10337ade13e3529c2a00491859b30f06b4bc786531fc3e91e9b037585ddf153",
-     "date": "2024-06-01",
-     "repo": "jangabrielsson/fibemu",
-     "commit": "0a875eea06e1089fc1c59468f0b789c86eb11766",
-     "path": "examples/fibaroExtra.lua",
-     "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/0a875eea06e1089fc1c59468f0b789c86eb11766/examples/fibaroExtra.lua"
+     "date": "2024-05-06",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "8d69318c694ddc1bc0a31853c68f6215ea4bab51",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/8d69318c694ddc1bc0a31853c68f6215ea4bab51/lib/fibaroExtra.lua"
+    },
+    {
+     "v": "0.964",
+     "sha": "7a83b2eb693221bf4fb986213cd447014a595cb9a54f8d96ff5b6e30c8e53a0f",
+     "date": "2024-06-05",
+     "repo": "jangabrielsson/EventRunner5",
+     "commit": "72aa880e42cc7594d0ceeb8f1f446c630391c85a",
+     "path": "fibaroExtra.lua",
+     "license": "none stated",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/EventRunner5/72aa880e42cc7594d0ceeb8f1f446c630391c85a/fibaroExtra.lua"
     },
     {
      "v": "0.966",
@@ -101,6 +1001,16 @@
      "path": "lib/fibaroExtra/fibaroExtra.lua",
      "license": "MIT",
      "url": "https://raw.githubusercontent.com/jangabrielsson/fibemu/a465ec55eb6c5a55a87de1ce6151bb0dee2bf451/lib/fibaroExtra/fibaroExtra.lua"
+    },
+    {
+     "v": "0.966",
+     "sha": "1fc8940daf79d4346d45adbdfa5631ceacf509238caa2101dc33ff7e1c1bec9f",
+     "date": "2024-09-29",
+     "repo": "jangabrielsson/TQAE",
+     "commit": "b703581e5120f4b46434d736ba3ad33db0ef649c",
+     "path": "lib/fibaroExtra.lua",
+     "license": "GPL-3.0",
+     "url": "https://raw.githubusercontent.com/jangabrielsson/TQAE/b703581e5120f4b46434d736ba3ad33db0ef649c/lib/fibaroExtra.lua"
     },
     {
      "v": "0.967",
@@ -285,12 +1195,12 @@
     {
      "v": "0.52",
      "sha": "c9135b747407783242ccedc48c8b682a15f622c49bd134fbbb632463abe9bd95",
-     "date": "2026-12-01",
+     "date": "2026-12-07",
      "repo": "jangabrielsson/flua",
-     "commit": "e8438e8bca4c2a4665b61dbaaf96904934ecd440",
+     "commit": "a68d9df6c7f10ab962faeba3c741c19c68ebe50c",
      "path": "src/flua/lua/lib/eventlib.lua",
      "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/e8438e8bca4c2a4665b61dbaaf96904934ecd440/src/flua/lua/lib/eventlib.lua"
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/a68d9df6c7f10ab962faeba3c741c19c68ebe50c/src/flua/lua/lib/eventlib.lua"
     }
    ]
   },
@@ -300,7 +1210,7 @@
     "version": "local\\s+VERSION\\s*=\\s*[\"\\']([\\d.]+)[\"\\']",
     "also": "(?i)QwikAppChild|QwikChild"
    },
-   "approved": "865b5022a65afaac34bd80024d6be8796b821d97c0726c651d5d54396cfddd68",
+   "approved": "bd0698d28e75647c99b8050a844051e542273538f8a3a5c99b777ea077cda60f",
    "versions": [
     {
      "v": "1.0",
@@ -505,7 +1415,7 @@
     {
      "v": "2.5.1",
      "sha": "bd0698d28e75647c99b8050a844051e542273538f8a3a5c99b777ea077cda60f",
-     "date": "2026-11-18",
+     "date": "2026-11-17",
      "repo": "jangabrielsson/flua",
      "commit": "296bebd4b4c51b671fa478bf3c8490aad037c6ec",
      "path": "src/flua/lua/lib/qwikchild.lua",
@@ -515,12 +1425,12 @@
     {
      "v": "2.5.1",
      "sha": "9e49343ea41fba135d92699774f86e648f3f7b822b06734972170e8261f09858",
-     "date": "2026-12-01",
+     "date": "2026-12-07",
      "repo": "jangabrielsson/flua",
-     "commit": "e8438e8bca4c2a4665b61dbaaf96904934ecd440",
+     "commit": "a68d9df6c7f10ab962faeba3c741c19c68ebe50c",
      "path": "src/flua/lua/lib/qwikchild.lua",
      "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/e8438e8bca4c2a4665b61dbaaf96904934ecd440/src/flua/lua/lib/qwikchild.lua"
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/a68d9df6c7f10ab962faeba3c741c19c68ebe50c/src/flua/lua/lib/qwikchild.lua"
     }
    ]
   }
