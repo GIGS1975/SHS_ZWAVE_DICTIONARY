@@ -1,1 +1,1 @@
-{"mfr":"0x0172","name":"PassivSystems Ltd.","devices":[{"label":"PL-HB1-ZW","desc":"PassivLiving Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2324/PassivLivingHubUserGuide1_2.pdf"}]}
+{"mfr":"0x0172","name":"PassivSystems Ltd.","devices":[{"label":"PL-HB1-ZW","desc":"PassivLiving Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

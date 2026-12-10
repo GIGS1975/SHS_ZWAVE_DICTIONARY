@@ -1,1 +1,1 @@
-{"mfr":"0x0196","name":"Bellatrix Systems, Inc.","devices":[{"label":"BrightSwitch","desc":"Touch Screen Wall Switch","match":[{"t":"0x00b7","i":"0x0097"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2347/Brightswitch_Users_Manual.pdf"}]}
+{"mfr":"0x0196","name":"Bellatrix Systems, Inc.","devices":[{"label":"BrightSwitch","desc":"Touch Screen Wall Switch","match":[{"t":"0x00b7","i":"0x0097"}],"params":[]}]}

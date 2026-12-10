@@ -1,1 +1,1 @@
-{"mfr":"0x0117","name":"Abilia","devices":[{"label":"419880","desc":"Gewa Andromeda Socket","match":[{"t":"0x0001","i":"0x0080"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1547/419880-84%20Manual%20Gewa%20Andromeda%20Socket%20SE,%20GB,%20NO,%20DK,%20DE,%20FR,%20NL,%20FI%20%20RevPB12.pdf"}]}
+{"mfr":"0x0117","name":"Abilia","devices":[{"label":"419880","desc":"Gewa Andromeda Socket","match":[{"t":"0x0001","i":"0x0080"}],"params":[]}]}

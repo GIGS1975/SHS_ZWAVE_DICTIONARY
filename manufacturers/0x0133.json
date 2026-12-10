@@ -1,1 +1,1 @@
-{"mfr":"0x0133","name":"Netgear","devices":[{"label":"PGZNG1-2ADNAS","desc":"Home Automation and Control Unit","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3106/Z-Wave%20Plus%20Guide.pdf"}]}
+{"mfr":"0x0133","name":"Netgear","devices":[{"label":"PGZNG1-2ADNAS","desc":"Home Automation and Control Unit","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

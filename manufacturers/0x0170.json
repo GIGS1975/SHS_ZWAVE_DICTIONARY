@@ -1,1 +1,1 @@
-{"mfr":"0x0170","name":"Powerhouse Dynamics","devices":[{"label":"950-000012","desc":"SiteSage","match":[{"t":"0x0000","i":"0x0000"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1432/Managing%20a%20SiteSage%20Z-Wave%20Plus%20Network.pdf"}]}
+{"mfr":"0x0170","name":"Powerhouse Dynamics","devices":[{"label":"950-000012","desc":"SiteSage","match":[{"t":"0x0000","i":"0x0000"}],"params":[]}]}

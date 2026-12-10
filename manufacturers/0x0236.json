@@ -1,1 +1,1 @@
-{"mfr":"0x0236","name":"Bandi Comm Tech Inc.","devices":[{"label":"BDS-301 Z","desc":"BANDI","match":[{"t":"0x0003","i":"0x0002"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1538/User%20Manual%20BANDI%20COMM%20TECH%20Oct%2029%202015.pdf"}]}
+{"mfr":"0x0236","name":"Bandi Comm Tech Inc.","devices":[{"label":"BDS-301 Z","desc":"BANDI","match":[{"t":"0x0003","i":"0x0002"}],"params":[]}]}

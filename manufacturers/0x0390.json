@@ -1,1 +1,1 @@
-{"mfr":"0x0390","name":"Alloy","devices":[{"label":"AH-HUB3","desc":"SmartHome Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4077/Alloy%20SmartHome%20Hub%20User%20Guide.pdf"}]}
+{"mfr":"0x0390","name":"Alloy","devices":[{"label":"AH-HUB3","desc":"SmartHome Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

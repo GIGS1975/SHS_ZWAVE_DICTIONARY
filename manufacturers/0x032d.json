@@ -1,1 +1,1 @@
-{"mfr":"0x032d","name":"Benetek","devices":[{"label":"BSL01","desc":"","match":[{"t":"0x3002","i":"0x0006"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2462/BENETEK_SL_EN_V4_Ed_5.pdf"}]}
+{"mfr":"0x032d","name":"Benetek","devices":[{"label":"BSL01","desc":"","match":[{"t":"0x3002","i":"0x0006"}],"params":[]}]}

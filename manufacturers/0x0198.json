@@ -1,1 +1,1 @@
-{"mfr":"0x0198","name":"Venstar Inc.","devices":[{"label":"T3700 / T3800 / T3900 / T4700 / T4800 / T4900","desc":"Voyager","match":[{"t":"0x0003","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1417/T3900manualJuly22.pdf"}]}
+{"mfr":"0x0198","name":"Venstar Inc.","devices":[{"label":"T3700 / T3800 / T3900 / T4700 / T4800 / T4900","desc":"Voyager","match":[{"t":"0x0003","i":"0x0001"}],"params":[]}]}

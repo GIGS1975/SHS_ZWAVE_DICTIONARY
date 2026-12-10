@@ -1,1 +1,1 @@
-{"mfr":"0x0246","name":"CentraLite Systems, Inc","devices":[{"label":"3210-L","desc":"Smart Plug","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1492/InstallationGuide-LowesSmartOutlet.pdf"}]}
+{"mfr":"0x0246","name":"CentraLite Systems, Inc","devices":[{"label":"3210-L","desc":"Smart Plug","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

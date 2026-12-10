@@ -1,1 +1,1 @@
-{"mfr":"0x019e","name":"iEXERGY GmbH","devices":[{"label":"Wibutler Pro","desc":"Multiradio Server for Home Automation with Optional Cloud Connectivitiy","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1513/UserManual_v1_0_2.pdf"}]}
+{"mfr":"0x019e","name":"iEXERGY GmbH","devices":[{"label":"Wibutler Pro","desc":"Multiradio Server for Home Automation with Optional Cloud Connectivitiy","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

@@ -1,1 +1,1 @@
-{"mfr":"0x042c","name":"Walmart, Inc.","devices":[{"label":"WMBR","desc":"Walmart WiFi Bridge","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3673/Updated%20User%20Manual%209.20.pdf"}]}
+{"mfr":"0x042c","name":"Walmart, Inc.","devices":[{"label":"WMBR","desc":"Walmart WiFi Bridge","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

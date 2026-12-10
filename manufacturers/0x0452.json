@@ -1,1 +1,1 @@
-{"mfr":"0x0452","name":"Ultraloq","devices":[{"label":"U-BOLT-PRO-ZWAVE","desc":"U-Bolt Pro Z-Wave Smart Lock","match":[{"t":"0x0004","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4115/U-Bolt%20Pro%20Z-Wave%20QuickGuide%20V1.4%20成品95x210cm(出血98mmx216mm)%2080g%20双胶纸%20共42P%20骑马钉装订.pdf"}]}
+{"mfr":"0x0452","name":"Ultraloq","devices":[{"label":"U-BOLT-PRO-ZWAVE","desc":"U-Bolt Pro Z-Wave Smart Lock","match":[{"t":"0x0004","i":"0x0001"}],"params":[]}]}

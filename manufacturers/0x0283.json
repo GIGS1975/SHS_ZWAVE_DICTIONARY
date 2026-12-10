@@ -1,1 +1,1 @@
-{"mfr":"0x0283","name":"TP-Link Technologies Co., Ltd.","devices":[{"label":"SMART HOME ROUTER","desc":"TP-LINK Smart Home Router","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2510/SR20SupportFAQv3ProductManual.pdf"}]}
+{"mfr":"0x0283","name":"TP-Link Technologies Co., Ltd.","devices":[{"label":"SMART HOME ROUTER","desc":"TP-LINK Smart Home Router","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0001","i":"0x0002"}],"params":[]}]}

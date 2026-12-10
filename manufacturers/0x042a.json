@@ -1,1 +1,1 @@
-{"mfr":"0x042a","name":"Great Connection System Pte. Ltd.","devices":[{"label":"ZD2105US-5","desc":"Recessed Door/ Window Sensor","match":[{"t":"0x2022","i":"0x2202"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3583/ZD2105-5%20GCS.pdf"}]}
+{"mfr":"0x042a","name":"Great Connection System Pte. Ltd.","devices":[{"label":"ZD2105US-5","desc":"Recessed Door/ Window Sensor","match":[{"t":"0x2022","i":"0x2202"}],"params":[]}]}

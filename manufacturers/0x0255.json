@@ -1,1 +1,1 @@
-{"mfr":"0x0255","name":"Remote Technologies Incorporated","devices":[{"label":"ZW-9","desc":"Z-Wave Interface Module","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2193/RTI_ZW-9_Reference_Guide%201.1%20-%20Final.pdf"}]}
+{"mfr":"0x0255","name":"Remote Technologies Incorporated","devices":[{"label":"ZW-9","desc":"Z-Wave Interface Module","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

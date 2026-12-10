@@ -1,1 +1,1 @@
-{"mfr":"0x0450","name":"Rent Café","devices":[{"label":"H3PS-WC1","desc":"HomeIQ Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/4299/Yardi_Hub_Manual_Console.pdf"}]}
+{"mfr":"0x0450","name":"Rent Café","devices":[{"label":"H3PS-WC1","desc":"HomeIQ Hub","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

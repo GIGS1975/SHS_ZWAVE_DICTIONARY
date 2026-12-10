@@ -1,1 +1,1 @@
-{"mfr":"0x027e","name":"Nokia","devices":[{"label":"G-240WZ","desc":"Nokia Smart Home GPON ONT","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0002","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2784/Nokia%20Smart%20Home%207368%20GPON%20ONT%20-%20G-240WZ-A.pdf"}]}
+{"mfr":"0x027e","name":"Nokia","devices":[{"label":"G-240WZ","desc":"Nokia Smart Home GPON ONT","match":[{"t":"0x0001","i":"0x0001"},{"t":"0x0002","i":"0x0001"}],"params":[]}]}

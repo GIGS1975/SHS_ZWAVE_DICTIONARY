@@ -3,6 +3,8 @@
 const {ConfigManager} = require('@zwave-js/config');
 const fs = require('fs'); const path = require('path');
 const OUT = process.argv[2];
+// manual links checked by the SHS Doctor (its tools/dictionary-manuals.mjs keeps them here)
+const MANUALS = (() => { try { return JSON.parse(fs.readFileSync(path.join(OUT, 'manuals.json'), 'utf8')); } catch { return {}; } })();
 const CFG = path.dirname(require.resolve('@zwave-js/config/package.json')) + '/config/devices';
 function fwKey(v){ const [a,b] = String(v).split('.').map(Number); return a*1000 + (b||0); }
 function fwStr(k){ return Math.floor(k/1000) + '.' + (k%1000); }
@@ -99,6 +101,10 @@ function breakpoints(file, seen = new Set()) {
     // the maker's manual, when the database names one (a link only, never a guess)
     const manual = d0.metadata && d0.metadata.manual;
     if (typeof manual === 'string' && /^https?:\/\//i.test(manual.trim())) dev.man = manual.trim();
+    // the SHS Doctor's checked links (manuals.json): a found link wins, a dead one goes
+    const mkey = mk + '|' + dev.label;
+    if (MANUALS.links && MANUALS.links[mkey]) dev.man = MANUALS.links[mkey];
+    else if (dev.man && MANUALS.gone && MANUALS.gone[mkey] === dev.man) delete dev.man;
     mans.get(mk).devices.push(dev);
     models++;
   }

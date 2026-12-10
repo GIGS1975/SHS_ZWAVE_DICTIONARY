@@ -1,1 +1,1 @@
-{"mfr":"0x0221","name":"HOSEOTELNET","devices":[{"label":"HT01-609I","desc":"DOOR/WINDOW SENSOR","match":[{"t":"0x0003","i":"0x0003"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1974/UserManual.pdf"}]}
+{"mfr":"0x0221","name":"HOSEOTELNET","devices":[{"label":"HT01-609I","desc":"DOOR/WINDOW SENSOR","match":[{"t":"0x0003","i":"0x0003"}],"params":[]}]}

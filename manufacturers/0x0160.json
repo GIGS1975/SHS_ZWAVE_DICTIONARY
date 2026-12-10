@@ -1,1 +1,1 @@
-{"mfr":"0x0160","name":"Essence Security","devices":[{"label":"ES800ZWP_EU_MXX","desc":"Z-Wave Extender","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2387/ESUGSL015%20WeR@Home%20Z-Wave%20User%20Guide%20Rev%201.4.2%20(rel%204.6%20certification).pdf"}]}
+{"mfr":"0x0160","name":"Essence Security","devices":[{"label":"ES800ZWP_EU_MXX","desc":"Z-Wave Extender","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

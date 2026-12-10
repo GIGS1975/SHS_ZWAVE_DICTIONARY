@@ -1,1 +1,1 @@
-{"mfr":"0x034b","name":"Glamo Inc.","devices":[{"label":"IRM-03WL","desc":"iRemocon Wi-Fi","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2789/mc-zw-nw-app-manual.pdf"}]}
+{"mfr":"0x034b","name":"Glamo Inc.","devices":[{"label":"IRM-03WL","desc":"iRemocon Wi-Fi","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

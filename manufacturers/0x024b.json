@@ -1,1 +1,1 @@
-{"mfr":"0x024b","name":"Huawei Technologies Co., Ltd.","devices":[{"label":"1015","desc":"EchoLife LS","match":[{"t":"0x0100","i":"0x0001"},{"t":"0x0100","i":"0x0010"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1877/31507632-Smart%20Home%20Gateway%20LS1015%20Quick%20Start%2002.pdf"}]}
+{"mfr":"0x024b","name":"Huawei Technologies Co., Ltd.","devices":[{"label":"1015","desc":"EchoLife LS","match":[{"t":"0x0100","i":"0x0001"},{"t":"0x0100","i":"0x0010"}],"params":[]}]}

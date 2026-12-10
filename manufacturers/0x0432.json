@@ -1,1 +1,1 @@
-{"mfr":"0x0432","name":"Gigaset","devices":[{"label":"S30851-S2563-R101","desc":"ONE X5100","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3596/Z-Wave_QSG_Zertifizierung_en_20190919.pdf"}]}
+{"mfr":"0x0432","name":"Gigaset","devices":[{"label":"S30851-S2563-R101","desc":"ONE X5100","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

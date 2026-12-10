@@ -1,1 +1,1 @@
-{"mfr":"0x031d","name":"Z-Wave Alliance","devices":[{"label":"ZWEECIT1","desc":"Certified Installer Toolkit","match":[{"t":"0x1101","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2465/Z-Wave%20Alliance%20Certified%20Installer%20Toolkit%20User%20Guide%20(v1.0).pdf"}]}
+{"mfr":"0x031d","name":"Z-Wave Alliance","devices":[{"label":"ZWEECIT1","desc":"Certified Installer Toolkit","match":[{"t":"0x1101","i":"0x0001"}],"params":[]}]}

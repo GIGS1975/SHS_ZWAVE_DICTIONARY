@@ -1,1 +1,1 @@
-{"mfr":"0x0399","name":"Hubitat","devices":[{"label":"C-7","desc":"Hubitat Elevation","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=product_documents/3921/Hubitat%20Elevation%20Z-Wave%20Manual-Rev%20R.pdf"}]}
+{"mfr":"0x0399","name":"Hubitat","devices":[{"label":"C-7","desc":"Hubitat Elevation","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

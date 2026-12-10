@@ -1,1 +1,1 @@
-{"mfr":"0x0195","name":"M2M Solution","devices":[{"label":"MYALERT001","desc":"MyAlert","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1295/150401_Manual_Z-Wave_V15.pdf"}]}
+{"mfr":"0x0195","name":"M2M Solution","devices":[{"label":"MYALERT001","desc":"MyAlert","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

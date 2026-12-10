@@ -1,1 +1,1 @@
-{"mfr":"0x0241","name":"NEEO AG","devices":[{"label":"6336-BRAIN-00008","desc":"NEEO Brain, EU","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2349/NEEO_ZWave-User-Documentation_final_V4.pdf"}]}
+{"mfr":"0x0241","name":"NEEO AG","devices":[{"label":"6336-BRAIN-00008","desc":"NEEO Brain, EU","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}

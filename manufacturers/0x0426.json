@@ -1,1 +1,1 @@
-{"mfr":"0x0426","name":"JR Automation Technology","devices":[{"label":"JR-4C01","desc":"4 CHANNEL RELAY","match":[{"t":"0x0003","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/3397/JR-4C01_USER_MANUAL_V1_EN.pdf"}]}
+{"mfr":"0x0426","name":"JR Automation Technology","devices":[{"label":"JR-4C01","desc":"4 CHANNEL RELAY","match":[{"t":"0x0003","i":"0x0001"}],"params":[]}]}

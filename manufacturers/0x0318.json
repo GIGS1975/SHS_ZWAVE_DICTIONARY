@@ -1,1 +1,1 @@
-{"mfr":"0x0318","name":"SBCK Corp.","devices":[{"label":"ZEM","desc":"","match":[{"t":"0x0003","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/2163/ZEM-1%20Market%20User%20Manual_v30.pdf"}]}
+{"mfr":"0x0318","name":"SBCK Corp.","devices":[{"label":"ZEM","desc":"","match":[{"t":"0x0003","i":"0x0001"}],"params":[]}]}

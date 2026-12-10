@@ -1,1 +1,1 @@
-{"mfr":"0x0136","name":"Systech Corporation","devices":[{"label":"SL-1500","desc":"SysLINK M2M Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[],"man":"https://products.z-wavealliance.org/ProductManual/File?folder=&filename=MarketCertificationFiles/1275/SysLINK%201000%20User%20Guide%20-%20Z-Wave%20Market%20Certification.docx"}]}
+{"mfr":"0x0136","name":"Systech Corporation","devices":[{"label":"SL-1500","desc":"SysLINK M2M Gateway","match":[{"t":"0x0001","i":"0x0001"}],"params":[]}]}
