@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "note": "Facts only: fingerprints (sha256 of the text with LF line ends and no trailing spaces) and pinned links to Jan Gabrielsson's repositories. No library code is copied here.",
  "settleDays": 14,
  "libraries": [
@@ -1195,12 +1195,12 @@
     {
      "v": "0.52",
      "sha": "c9135b747407783242ccedc48c8b682a15f622c49bd134fbbb632463abe9bd95",
-     "date": "2026-12-07",
+     "date": "2026-12-10",
      "repo": "jangabrielsson/flua",
-     "commit": "a68d9df6c7f10ab962faeba3c741c19c68ebe50c",
+     "commit": "ea2a1a38dab2abd0ca8ef8c1330a35aa7b251875",
      "path": "src/flua/lua/lib/eventlib.lua",
      "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/a68d9df6c7f10ab962faeba3c741c19c68ebe50c/src/flua/lua/lib/eventlib.lua"
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/ea2a1a38dab2abd0ca8ef8c1330a35aa7b251875/src/flua/lua/lib/eventlib.lua"
     }
    ]
   },
@@ -1425,12 +1425,12 @@
     {
      "v": "2.5.1",
      "sha": "9e49343ea41fba135d92699774f86e648f3f7b822b06734972170e8261f09858",
-     "date": "2026-12-07",
+     "date": "2026-12-10",
      "repo": "jangabrielsson/flua",
-     "commit": "a68d9df6c7f10ab962faeba3c741c19c68ebe50c",
+     "commit": "ea2a1a38dab2abd0ca8ef8c1330a35aa7b251875",
      "path": "src/flua/lua/lib/qwikchild.lua",
      "license": "MIT",
-     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/a68d9df6c7f10ab962faeba3c741c19c68ebe50c/src/flua/lua/lib/qwikchild.lua"
+     "url": "https://raw.githubusercontent.com/jangabrielsson/flua/ea2a1a38dab2abd0ca8ef8c1330a35aa7b251875/src/flua/lua/lib/qwikchild.lua"
     }
    ]
   }
